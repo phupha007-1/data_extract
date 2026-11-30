@@ -6,5 +6,4 @@ sources:
     schema: raw
     tables:
     - name: suppliers
-      descriotion: ผู้จำหน่าย
-      
+      descriotion: ผู้จำหน่ายสินค้า
