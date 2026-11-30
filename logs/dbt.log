@@ -1,0 +1,1417 @@
+[0m08:01:30.364023 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x77541c1de120>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x77541e034cd0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x77541ab5f890>]}
+
+
+============================== 08:01:30.373072 | de131480-6445-4427-a260-90bf6980edd9 ==============================
+[0m08:01:30.373072 [info ] [MainThread]: Running with dbt=1.12.7
+[0m08:01:30.376003 [debug] [MainThread]: running dbt with arguments {'empty': 'None', 'use_experimental_parser': 'False', 'profiles_dir': '.', 'log_path': '/workspaces/data_extract/logs', 'version_check': 'True', 'introspect': 'True', 'log_format': 'default', 'use_colors': 'True', 'debug': 'False', 'indirect_selection': 'eager', 'hints_enabled': 'True', 'warn_error': 'None', 'static_parser': 'True', 'partial_parse': 'True', 'printer_width': '80', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'cache_selected_only': 'False', 'fail_fast': 'False', 'maximum_seed_size_mib': '1', 'log_cache_events': 'False', 'write_json': 'True', 'no_print': 'None', 'invocation_command': 'dbt debug --profiles-dir .', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'target_path': 'None'}
+[0m08:01:30.394129 [info ] [MainThread]: dbt version: 1.12.7
+[0m08:01:30.395653 [info ] [MainThread]: python version: 3.14.2
+[0m08:01:30.396448 [info ] [MainThread]: python path: /workspaces/data_extract/.venv/bin/python
+[0m08:01:30.397195 [info ] [MainThread]: os info: Linux-6.8.0-1070-azure-x86_64-with-glibc2.39
+[0m08:01:30.779886 [info ] [MainThread]: Using profiles dir at .
+[0m08:01:30.782639 [info ] [MainThread]: Using profiles.yml file at ./profiles.yml
+[0m08:01:30.787926 [info ] [MainThread]: Using dbt_project.yml file at /workspaces/data_extract/dbt_project.yml
+[0m08:01:30.791602 [info ] [MainThread]: adapter type: duckdb
+[0m08:01:30.794965 [info ] [MainThread]: adapter version: 1.11.1
+[0m08:01:31.143649 [info ] [MainThread]: Configuration:
+[0m08:01:31.145429 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m08:01:31.146493 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m08:01:31.147190 [info ] [MainThread]: Required dependencies:
+[0m08:01:31.148015 [debug] [MainThread]: Executing "git --help"
+[0m08:01:31.155332 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   history    EXPERIMENTAL: Rewrite history\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Set `HEAD` or the index to a known state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m08:01:31.156085 [debug] [MainThread]: STDERR: "b''"
+[0m08:01:31.156750 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m08:01:31.157523 [info ] [MainThread]: Connection:
+[0m08:01:31.158411 [info ] [MainThread]:   database: northwind
+[0m08:01:31.159178 [info ] [MainThread]:   schema: main
+[0m08:01:31.159872 [info ] [MainThread]:   path: northwind.duckdb
+[0m08:01:31.160522 [info ] [MainThread]:   config_options: None
+[0m08:01:31.161127 [info ] [MainThread]:   extensions: None
+[0m08:01:31.161863 [info ] [MainThread]:   settings: {}
+[0m08:01:31.162604 [info ] [MainThread]:   external_root: .
+[0m08:01:31.163375 [info ] [MainThread]:   use_credential_provider: None
+[0m08:01:31.163999 [info ] [MainThread]:   attach: None
+[0m08:01:31.165136 [info ] [MainThread]:   filesystems: None
+[0m08:01:31.168369 [info ] [MainThread]:   remote: None
+[0m08:01:31.169471 [info ] [MainThread]:   plugins: None
+[0m08:01:31.171626 [info ] [MainThread]:   disable_transactions: False
+[0m08:01:31.177601 [info ] [MainThread]: Registered adapter: duckdb=1.11.1
+[0m08:01:31.449836 [debug] [MainThread]: Acquiring new duckdb connection 'debug'
+[0m08:01:31.539596 [debug] [MainThread]: Using duckdb connection "debug"
+[0m08:01:31.540243 [debug] [MainThread]: On debug: select 1 as id
+[0m08:01:31.540731 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m08:01:31.828811 [debug] [MainThread]: SQL status: OK in 0.288 seconds
+[0m08:01:31.830747 [debug] [MainThread]: On debug: Close
+[0m08:01:31.834432 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m08:01:31.837049 [info ] [MainThread]: [32mAll checks passed![0m
+[0m08:01:31.845009 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": true, "command_wall_clock_time": 1.780663, "process_in_blocks": "13256", "process_kernel_time": 0.438161, "process_mem_max_rss": "169864", "process_out_blocks": "24", "process_user_time": 2.907364}
+[0m08:01:31.847032 [debug] [MainThread]: Command `dbt debug` succeeded at 08:01:31.846869 after 1.78 seconds
+[0m08:01:31.847967 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m08:01:31.848781 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x775415a36b10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7754159b3e30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7754155147c0>]}
+[0m08:01:31.849594 [debug] [MainThread]: Flushing usage events
+[0m08:01:32.817876 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m08:07:33.042969 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7cab1c6c6120>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7cab1e508b90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7cab1aebf890>]}
+
+
+============================== 08:07:33.046499 | 863dfa27-3898-4772-afb7-88d39a3a490d ==============================
+[0m08:07:33.046499 [info ] [MainThread]: Running with dbt=1.12.7
+[0m08:07:33.047383 [debug] [MainThread]: running dbt with arguments {'log_cache_events': 'False', 'static_parser': 'True', 'log_format': 'default', 'write_json': 'True', 'introspect': 'True', 'printer_width': '80', 'maximum_seed_size_mib': '1', 'send_anonymous_usage_stats': 'True', 'partial_parse': 'True', 'warn_error': 'None', 'target_path': 'None', 'cache_selected_only': 'False', 'fail_fast': 'False', 'version_check': 'True', 'use_colors': 'True', 'no_print': 'None', 'hints_enabled': 'True', 'log_path': '/workspaces/data_extract/logs', 'empty': 'False', 'quiet': 'False', 'invocation_command': 'dbt run --select stg_supplier --profiles-dir .', 'use_experimental_parser': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'debug': 'False', 'profiles_dir': '.', 'indirect_selection': 'eager'}
+[0m08:07:33.459024 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '863dfa27-3898-4772-afb7-88d39a3a490d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7cab1ec33e10>]}
+[0m08:07:33.571779 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '863dfa27-3898-4772-afb7-88d39a3a490d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7cab1aec0af0>]}
+[0m08:07:33.574047 [info ] [MainThread]: Registered adapter: duckdb=1.11.1
+[0m08:07:33.718831 [debug] [MainThread]: checksum: b0a56782480c7b64fd2304136f201a92265791ea20411a573454b046b3210e26, vars: {}, profile: northwind_dw, target: dev, version: 1.12.7
+[0m08:07:33.719715 [info ] [MainThread]: Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m08:07:33.720499 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': '863dfa27-3898-4772-afb7-88d39a3a490d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7cab15f46850>]}
+[0m08:07:35.565931 [warn ] [MainThread]: [[33mWARNING[0m]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 1 unused configuration paths:
+- models.northwind_dw.warehouse
+[0m08:07:35.570656 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '863dfa27-3898-4772-afb7-88d39a3a490d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7cab14e45400>]}
+[0m08:07:35.696283 [debug] [MainThread]: Wrote artifact WritableManifest to /workspaces/data_extract/target/manifest.json
+[0m08:07:35.699802 [debug] [MainThread]: Wrote artifact SemanticManifest to /workspaces/data_extract/target/semantic_manifest.json
+[0m08:07:35.713433 [debug] [MainThread]: Wrote artifact OsiDocument to /workspaces/data_extract/target/osi_document.json
+[0m08:07:35.722325 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '863dfa27-3898-4772-afb7-88d39a3a490d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7cab14a6faf0>]}
+[0m08:07:35.722883 [info ] [MainThread]: Found 1 model, 1 source, 512 macros
+[0m08:07:35.723440 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '863dfa27-3898-4772-afb7-88d39a3a490d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7cab1491a410>]}
+[0m08:07:35.725376 [info ] [MainThread]: 
+[0m08:07:35.725906 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m08:07:35.726420 [info ] [MainThread]: 
+[0m08:07:35.727148 [debug] [MainThread]: Acquiring new duckdb connection 'master'
+[0m08:07:35.728286 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_northwind'
+[0m08:07:35.767195 [debug] [ThreadPool]: Using duckdb connection "list_northwind"
+[0m08:07:35.767841 [debug] [ThreadPool]: On list_northwind: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "connection_name": "list_northwind"} */
+
+    
+    select schema_name
+    from system.information_schema.schemata
+    
+    where lower(catalog_name) = '"northwind"'
+    
+  
+  
+[0m08:07:35.768351 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m08:07:35.822008 [debug] [ThreadPool]: SQL status: OK in 0.054 seconds
+[0m08:07:35.823725 [debug] [ThreadPool]: On list_northwind: Close
+[0m08:07:35.824800 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_northwind, now create_northwind_main_staging)
+[0m08:07:35.825532 [debug] [ThreadPool]: Creating schema "database: "northwind"
+schema: "main_staging"
+"
+[0m08:07:35.837266 [debug] [ThreadPool]: Using duckdb connection "create_northwind_main_staging"
+[0m08:07:35.837814 [debug] [ThreadPool]: On create_northwind_main_staging: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "connection_name": "create_northwind_main_staging"} */
+
+    
+        select type from duckdb_databases()
+        where lower(database_name)='northwind'
+        and type != 'duckdb'
+    
+  
+[0m08:07:35.838306 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m08:07:35.840975 [debug] [ThreadPool]: SQL status: OK in 0.003 seconds
+[0m08:07:35.842644 [debug] [ThreadPool]: Using duckdb connection "create_northwind_main_staging"
+[0m08:07:35.843259 [debug] [ThreadPool]: On create_northwind_main_staging: BEGIN
+[0m08:07:35.843952 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m08:07:35.844417 [debug] [ThreadPool]: Using duckdb connection "create_northwind_main_staging"
+[0m08:07:35.844862 [debug] [ThreadPool]: On create_northwind_main_staging: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "connection_name": "create_northwind_main_staging"} */
+
+    
+    
+        create schema if not exists "northwind"."main_staging"
+    
+[0m08:07:35.845633 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m08:07:35.846590 [debug] [ThreadPool]: On create_northwind_main_staging: COMMIT
+[0m08:07:35.847030 [debug] [ThreadPool]: Using duckdb connection "create_northwind_main_staging"
+[0m08:07:35.847507 [debug] [ThreadPool]: On create_northwind_main_staging: COMMIT
+[0m08:07:35.852264 [debug] [ThreadPool]: SQL status: OK in 0.004 seconds
+[0m08:07:35.852725 [debug] [ThreadPool]: On create_northwind_main_staging: Close
+[0m08:07:35.854425 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly create_northwind_main_staging, now list_northwind_main_staging)
+[0m08:07:35.859810 [debug] [ThreadPool]: Using duckdb connection "list_northwind_main_staging"
+[0m08:07:35.860315 [debug] [ThreadPool]: On list_northwind_main_staging: BEGIN
+[0m08:07:35.860729 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m08:07:35.861518 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m08:07:35.861949 [debug] [ThreadPool]: Using duckdb connection "list_northwind_main_staging"
+[0m08:07:35.862458 [debug] [ThreadPool]: On list_northwind_main_staging: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "connection_name": "list_northwind_main_staging"} */
+select
+      'northwind' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main_staging'
+    and lower(table_catalog) = 'northwind'
+  
+[0m08:07:35.865303 [debug] [ThreadPool]: SQL status: OK in 0.002 seconds
+[0m08:07:35.866542 [debug] [ThreadPool]: On list_northwind_main_staging: ROLLBACK
+[0m08:07:35.867274 [debug] [ThreadPool]: On list_northwind_main_staging: Close
+[0m08:07:35.868616 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '863dfa27-3898-4772-afb7-88d39a3a490d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7cab14a62bd0>]}
+[0m08:07:35.869254 [debug] [MainThread]: Using duckdb connection "master"
+[0m08:07:35.869687 [debug] [MainThread]: On master: BEGIN
+[0m08:07:35.870275 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m08:07:35.871268 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m08:07:35.871738 [debug] [MainThread]: On master: COMMIT
+[0m08:07:35.872131 [debug] [MainThread]: Using duckdb connection "master"
+[0m08:07:35.872566 [debug] [MainThread]: On master: COMMIT
+[0m08:07:35.873185 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m08:07:35.873920 [debug] [MainThread]: On master: Close
+[0m08:07:35.880414 [debug] [Thread-1 (]: Began running node model.northwind_dw.stg_supplier
+[0m08:07:35.882178 [info ] [Thread-1 (]: 1 of 1 START sql view model main_staging.stg_supplier .......................... [RUN]
+[0m08:07:35.883394 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly list_northwind_main_staging, now model.northwind_dw.stg_supplier)
+[0m08:07:35.884139 [debug] [Thread-1 (]: Began compiling node model.northwind_dw.stg_supplier
+[0m08:07:35.896096 [debug] [Thread-1 (]: Writing injected SQL for node "model.northwind_dw.stg_supplier"
+[0m08:07:35.897682 [debug] [Thread-1 (]: Began executing node model.northwind_dw.stg_supplier
+[0m08:07:35.899681 [debug] [Thread-1 (]: Using duckdb connection "model.northwind_dw.stg_supplier"
+[0m08:07:35.900679 [debug] [Thread-1 (]: On model.northwind_dw.stg_supplier: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "node_id": "model.northwind_dw.stg_supplier"} */
+select database_name, type from duckdb_databases()
+[0m08:07:35.901441 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m08:07:35.903129 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m08:07:35.905300 [debug] [Thread-1 (]: Using duckdb connection "model.northwind_dw.stg_supplier"
+[0m08:07:35.906037 [debug] [Thread-1 (]: On model.northwind_dw.stg_supplier: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "node_id": "model.northwind_dw.stg_supplier"} */
+
+                    select table_name, constraint_type from duckdb_constraints()
+                    where lower(database_name) = lower('northwind')
+                      and lower(schema_name) = lower('main_staging')
+                      and constraint_type in ('PRIMARY KEY', 'UNIQUE', 'FOREIGN KEY')
+                    
+[0m08:07:35.918684 [debug] [Thread-1 (]: SQL status: OK in 0.012 seconds
+[0m08:07:36.038899 [debug] [Thread-1 (]: Writing runtime sql for node "model.northwind_dw.stg_supplier"
+[0m08:07:36.040848 [debug] [Thread-1 (]: Using duckdb connection "model.northwind_dw.stg_supplier"
+[0m08:07:36.041659 [debug] [Thread-1 (]: On model.northwind_dw.stg_supplier: BEGIN
+[0m08:07:36.042950 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m08:07:36.043691 [debug] [Thread-1 (]: Using duckdb connection "model.northwind_dw.stg_supplier"
+[0m08:07:36.044913 [debug] [Thread-1 (]: On model.northwind_dw.stg_supplier: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "node_id": "model.northwind_dw.stg_supplier"} */
+
+  
+  create view "northwind"."main_staging"."stg_supplier__dbt_tmp" as (
+    select
+    id as supplier_id,
+    company as supplier_company,
+    city,
+    state_province,
+    country_region
+from "northwind"."raw"."suppliers"
+  );
+
+[0m08:07:36.051106 [debug] [Thread-1 (]: SQL status: OK in 0.005 seconds
+[0m08:07:36.061298 [debug] [Thread-1 (]: Using duckdb connection "model.northwind_dw.stg_supplier"
+[0m08:07:36.061858 [debug] [Thread-1 (]: On model.northwind_dw.stg_supplier: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "node_id": "model.northwind_dw.stg_supplier"} */
+alter view "northwind"."main_staging"."stg_supplier__dbt_tmp" rename to "stg_supplier"
+[0m08:07:36.096876 [debug] [Thread-1 (]: SQL status: OK in 0.034 seconds
+[0m08:07:36.112952 [debug] [Thread-1 (]: On model.northwind_dw.stg_supplier: COMMIT
+[0m08:07:36.113598 [debug] [Thread-1 (]: Using duckdb connection "model.northwind_dw.stg_supplier"
+[0m08:07:36.114120 [debug] [Thread-1 (]: On model.northwind_dw.stg_supplier: COMMIT
+[0m08:07:36.118272 [debug] [Thread-1 (]: SQL status: OK in 0.004 seconds
+[0m08:07:36.123745 [debug] [Thread-1 (]: Using duckdb connection "model.northwind_dw.stg_supplier"
+[0m08:07:36.124329 [debug] [Thread-1 (]: On model.northwind_dw.stg_supplier: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "node_id": "model.northwind_dw.stg_supplier"} */
+
+      drop view if exists "northwind"."main_staging"."stg_supplier__dbt_backup" cascade
+    
+[0m08:07:36.125290 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m08:07:36.128192 [debug] [Thread-1 (]: On model.northwind_dw.stg_supplier: Close
+[0m08:07:36.130083 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '863dfa27-3898-4772-afb7-88d39a3a490d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7cab1c3bb1d0>]}
+[0m08:07:36.130894 [info ] [Thread-1 (]: 1 of 1 OK created sql view model main_staging.stg_supplier ..................... [[32mOK[0m in 0.25s]
+[0m08:07:36.131812 [debug] [Thread-1 (]: Finished running node model.northwind_dw.stg_supplier
+[0m08:07:36.133608 [debug] [MainThread]: Using duckdb connection "master"
+[0m08:07:36.134054 [debug] [MainThread]: On master: BEGIN
+[0m08:07:36.134491 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m08:07:36.135351 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m08:07:36.135854 [debug] [MainThread]: On master: COMMIT
+[0m08:07:36.136397 [debug] [MainThread]: Using duckdb connection "master"
+[0m08:07:36.136868 [debug] [MainThread]: On master: COMMIT
+[0m08:07:36.137683 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m08:07:36.138450 [debug] [MainThread]: On master: Close
+[0m08:07:36.139168 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m08:07:36.141411 [debug] [MainThread]: Connection 'model.northwind_dw.stg_supplier' was properly closed.
+[0m08:07:36.142003 [info ] [MainThread]: 
+[0m08:07:36.142656 [info ] [MainThread]: Finished running 1 view model in 0 hours 0 minutes and 0.42 seconds (0.42s).
+[0m08:07:36.143710 [debug] [MainThread]: Command end result
+[0m08:07:36.186679 [debug] [MainThread]: Wrote artifact WritableManifest to /workspaces/data_extract/target/manifest.json
+[0m08:07:36.190542 [debug] [MainThread]: Wrote artifact SemanticManifest to /workspaces/data_extract/target/semantic_manifest.json
+[0m08:07:36.194121 [debug] [MainThread]: Wrote artifact OsiDocument to /workspaces/data_extract/target/osi_document.json
+[0m08:07:36.210619 [debug] [MainThread]: Wrote artifact RunExecutionResult to /workspaces/data_extract/target/run_results.json
+[0m08:07:36.211456 [info ] [MainThread]: 
+[0m08:07:36.212521 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m08:07:36.213514 [info ] [MainThread]: 
+[0m08:07:36.214305 [info ] [MainThread]: Done. PASS=1 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=1
+[0m08:07:36.215582 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": true, "command_wall_clock_time": 3.323627, "process_in_blocks": "1968", "process_kernel_time": 0.427416, "process_mem_max_rss": "201572", "process_out_blocks": "3744", "process_user_time": 4.613556}
+[0m08:07:36.216282 [debug] [MainThread]: Command `dbt run` succeeded at 08:07:36.216128 after 3.32 seconds
+[0m08:07:36.216863 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7cab14a4fbb0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7cab07c8fc80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7cab1c52e250>]}
+[0m08:07:36.217503 [debug] [MainThread]: Flushing usage events
+[0m08:07:37.182888 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m08:11:44.250294 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x79d1ec5c2120>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x79d1ee404cd0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x79d1eadbb890>]}
+
+
+============================== 08:11:44.256316 | f4a47c80-88b9-4d67-aaad-7a9abaa5fb34 ==============================
+[0m08:11:44.256316 [info ] [MainThread]: Running with dbt=1.12.7
+[0m08:11:44.257452 [debug] [MainThread]: running dbt with arguments {'fail_fast': 'False', 'log_cache_events': 'False', 'no_print': 'None', 'log_format': 'default', 'invocation_command': 'dbt run --select stg_suppliers', 'log_path': '/workspaces/data_extract/logs', 'partial_parse': 'True', 'write_json': 'True', 'version_check': 'True', 'empty': 'False', 'static_parser': 'True', 'profiles_dir': '/workspaces/data_extract', 'use_experimental_parser': 'False', 'use_colors': 'True', 'printer_width': '80', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'introspect': 'True', 'indirect_selection': 'eager', 'debug': 'False', 'send_anonymous_usage_stats': 'True', 'cache_selected_only': 'False', 'target_path': 'None', 'hints_enabled': 'True', 'quiet': 'False', 'warn_error': 'None', 'maximum_seed_size_mib': '1'}
+[0m08:11:44.614491 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'f4a47c80-88b9-4d67-aaad-7a9abaa5fb34', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x79d1eeb2fe10>]}
+[0m08:11:44.762349 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'f4a47c80-88b9-4d67-aaad-7a9abaa5fb34', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x79d1eadbcaf0>]}
+[0m08:11:44.764948 [info ] [MainThread]: Registered adapter: duckdb=1.11.1
+[0m08:11:44.894633 [debug] [MainThread]: checksum: b0a56782480c7b64fd2304136f201a92265791ea20411a573454b046b3210e26, vars: {}, profile: northwind_dw, target: dev, version: 1.12.7
+[0m08:11:45.044425 [debug] [MainThread]: Partial parsing enabled: 1 files deleted, 1 files added, 0 files changed.
+[0m08:11:45.045171 [debug] [MainThread]: Partial parsing: added file: northwind_dw://models/staging/stg_suppliers.sql
+[0m08:11:45.045735 [debug] [MainThread]: Partial parsing: deleted file: northwind_dw://models/staging/stg_supplier.sql
+[0m08:11:45.453066 [warn ] [MainThread]: [[33mWARNING[0m]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 1 unused configuration paths:
+- models.northwind_dw.warehouse
+[0m08:11:45.457689 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'f4a47c80-88b9-4d67-aaad-7a9abaa5fb34', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x79d1e5aded50>]}
+[0m08:11:45.581469 [debug] [MainThread]: Wrote artifact WritableManifest to /workspaces/data_extract/target/manifest.json
+[0m08:11:45.592423 [debug] [MainThread]: Wrote artifact SemanticManifest to /workspaces/data_extract/target/semantic_manifest.json
+[0m08:11:45.618027 [debug] [MainThread]: Wrote artifact OsiDocument to /workspaces/data_extract/target/osi_document.json
+[0m08:11:45.628370 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'f4a47c80-88b9-4d67-aaad-7a9abaa5fb34', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x79d1e52332f0>]}
+[0m08:11:45.628956 [info ] [MainThread]: Found 1 model, 1 source, 512 macros
+[0m08:11:45.629521 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'f4a47c80-88b9-4d67-aaad-7a9abaa5fb34', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x79d1e529da90>]}
+[0m08:11:45.631458 [info ] [MainThread]: 
+[0m08:11:45.631988 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m08:11:45.632633 [info ] [MainThread]: 
+[0m08:11:45.633398 [debug] [MainThread]: Acquiring new duckdb connection 'master'
+[0m08:11:45.634505 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_northwind'
+[0m08:11:45.728703 [debug] [ThreadPool]: Using duckdb connection "list_northwind"
+[0m08:11:45.729583 [debug] [ThreadPool]: On list_northwind: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "connection_name": "list_northwind"} */
+
+    
+    select schema_name
+    from system.information_schema.schemata
+    
+    where lower(catalog_name) = '"northwind"'
+    
+  
+  
+[0m08:11:45.730537 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m08:11:45.788452 [debug] [ThreadPool]: SQL status: OK in 0.058 seconds
+[0m08:11:45.793725 [debug] [ThreadPool]: On list_northwind: Close
+[0m08:11:45.796943 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_northwind, now create_northwind_main_staging)
+[0m08:11:45.797937 [debug] [ThreadPool]: Creating schema "database: "northwind"
+schema: "main_staging"
+"
+[0m08:11:45.812767 [debug] [ThreadPool]: Using duckdb connection "create_northwind_main_staging"
+[0m08:11:45.813623 [debug] [ThreadPool]: On create_northwind_main_staging: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "connection_name": "create_northwind_main_staging"} */
+
+    
+        select type from duckdb_databases()
+        where lower(database_name)='northwind'
+        and type != 'duckdb'
+    
+  
+[0m08:11:45.814443 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m08:11:45.817127 [debug] [ThreadPool]: SQL status: OK in 0.003 seconds
+[0m08:11:45.820583 [debug] [ThreadPool]: Using duckdb connection "create_northwind_main_staging"
+[0m08:11:45.821383 [debug] [ThreadPool]: On create_northwind_main_staging: BEGIN
+[0m08:11:45.822624 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m08:11:45.823723 [debug] [ThreadPool]: Using duckdb connection "create_northwind_main_staging"
+[0m08:11:45.824510 [debug] [ThreadPool]: On create_northwind_main_staging: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "connection_name": "create_northwind_main_staging"} */
+
+    
+    
+        create schema if not exists "northwind"."main_staging"
+    
+[0m08:11:45.826445 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m08:11:45.828199 [debug] [ThreadPool]: On create_northwind_main_staging: COMMIT
+[0m08:11:45.829135 [debug] [ThreadPool]: Using duckdb connection "create_northwind_main_staging"
+[0m08:11:45.830198 [debug] [ThreadPool]: On create_northwind_main_staging: COMMIT
+[0m08:11:45.831582 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m08:11:45.832523 [debug] [ThreadPool]: On create_northwind_main_staging: Close
+[0m08:11:45.837698 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly create_northwind_main_staging, now list_northwind_main_staging)
+[0m08:11:45.845139 [debug] [ThreadPool]: Using duckdb connection "list_northwind_main_staging"
+[0m08:11:45.845629 [debug] [ThreadPool]: On list_northwind_main_staging: BEGIN
+[0m08:11:45.846072 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m08:11:45.846863 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m08:11:45.847319 [debug] [ThreadPool]: Using duckdb connection "list_northwind_main_staging"
+[0m08:11:45.847779 [debug] [ThreadPool]: On list_northwind_main_staging: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "connection_name": "list_northwind_main_staging"} */
+select
+      'northwind' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main_staging'
+    and lower(table_catalog) = 'northwind'
+  
+[0m08:11:45.850365 [debug] [ThreadPool]: SQL status: OK in 0.002 seconds
+[0m08:11:45.851709 [debug] [ThreadPool]: On list_northwind_main_staging: ROLLBACK
+[0m08:11:45.852394 [debug] [ThreadPool]: On list_northwind_main_staging: Close
+[0m08:11:45.853515 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'f4a47c80-88b9-4d67-aaad-7a9abaa5fb34', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x79d1e4540390>]}
+[0m08:11:45.854084 [debug] [MainThread]: Using duckdb connection "master"
+[0m08:11:45.854568 [debug] [MainThread]: On master: BEGIN
+[0m08:11:45.855004 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m08:11:45.855793 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m08:11:45.856248 [debug] [MainThread]: On master: COMMIT
+[0m08:11:45.856700 [debug] [MainThread]: Using duckdb connection "master"
+[0m08:11:45.857120 [debug] [MainThread]: On master: COMMIT
+[0m08:11:45.857804 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m08:11:45.858269 [debug] [MainThread]: On master: Close
+[0m08:11:45.862453 [debug] [Thread-1 (]: Began running node model.northwind_dw.stg_suppliers
+[0m08:11:45.863131 [info ] [Thread-1 (]: 1 of 1 START sql view model main_staging.stg_suppliers ......................... [RUN]
+[0m08:11:45.863873 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly list_northwind_main_staging, now model.northwind_dw.stg_suppliers)
+[0m08:11:45.864445 [debug] [Thread-1 (]: Began compiling node model.northwind_dw.stg_suppliers
+[0m08:11:45.870940 [debug] [Thread-1 (]: Writing injected SQL for node "model.northwind_dw.stg_suppliers"
+[0m08:11:45.873202 [debug] [Thread-1 (]: Began executing node model.northwind_dw.stg_suppliers
+[0m08:11:45.877438 [debug] [Thread-1 (]: Using duckdb connection "model.northwind_dw.stg_suppliers"
+[0m08:11:45.879376 [debug] [Thread-1 (]: On model.northwind_dw.stg_suppliers: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "node_id": "model.northwind_dw.stg_suppliers"} */
+select database_name, type from duckdb_databases()
+[0m08:11:45.880415 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m08:11:45.881879 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m08:11:45.883262 [debug] [Thread-1 (]: Using duckdb connection "model.northwind_dw.stg_suppliers"
+[0m08:11:45.883805 [debug] [Thread-1 (]: On model.northwind_dw.stg_suppliers: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "node_id": "model.northwind_dw.stg_suppliers"} */
+
+                    select table_name, constraint_type from duckdb_constraints()
+                    where lower(database_name) = lower('northwind')
+                      and lower(schema_name) = lower('main_staging')
+                      and constraint_type in ('PRIMARY KEY', 'UNIQUE', 'FOREIGN KEY')
+                    
+[0m08:11:45.895744 [debug] [Thread-1 (]: SQL status: OK in 0.011 seconds
+[0m08:11:45.934427 [debug] [Thread-1 (]: Writing runtime sql for node "model.northwind_dw.stg_suppliers"
+[0m08:11:45.935318 [debug] [Thread-1 (]: Using duckdb connection "model.northwind_dw.stg_suppliers"
+[0m08:11:45.935855 [debug] [Thread-1 (]: On model.northwind_dw.stg_suppliers: BEGIN
+[0m08:11:45.936732 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m08:11:45.937267 [debug] [Thread-1 (]: Using duckdb connection "model.northwind_dw.stg_suppliers"
+[0m08:11:45.937886 [debug] [Thread-1 (]: On model.northwind_dw.stg_suppliers: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "node_id": "model.northwind_dw.stg_suppliers"} */
+
+  
+  create view "northwind"."main_staging"."stg_suppliers__dbt_tmp" as (
+    select
+    id as supplier_id,
+    company as supplier_company,
+    city,
+    state_province,
+    country_region
+from "northwind"."raw"."suppliers"
+  );
+
+[0m08:11:45.939000 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m08:11:45.945588 [debug] [Thread-1 (]: Using duckdb connection "model.northwind_dw.stg_suppliers"
+[0m08:11:45.946312 [debug] [Thread-1 (]: On model.northwind_dw.stg_suppliers: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "node_id": "model.northwind_dw.stg_suppliers"} */
+alter view "northwind"."main_staging"."stg_suppliers__dbt_tmp" rename to "stg_suppliers"
+[0m08:11:45.947543 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m08:11:45.963446 [debug] [Thread-1 (]: On model.northwind_dw.stg_suppliers: COMMIT
+[0m08:11:45.964032 [debug] [Thread-1 (]: Using duckdb connection "model.northwind_dw.stg_suppliers"
+[0m08:11:45.964589 [debug] [Thread-1 (]: On model.northwind_dw.stg_suppliers: COMMIT
+[0m08:11:45.992186 [debug] [Thread-1 (]: SQL status: OK in 0.027 seconds
+[0m08:11:45.998171 [debug] [Thread-1 (]: Using duckdb connection "model.northwind_dw.stg_suppliers"
+[0m08:11:45.998737 [debug] [Thread-1 (]: On model.northwind_dw.stg_suppliers: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "node_id": "model.northwind_dw.stg_suppliers"} */
+
+      drop view if exists "northwind"."main_staging"."stg_suppliers__dbt_backup" cascade
+    
+[0m08:11:45.999673 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m08:11:46.002278 [debug] [Thread-1 (]: On model.northwind_dw.stg_suppliers: Close
+[0m08:11:46.004134 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'f4a47c80-88b9-4d67-aaad-7a9abaa5fb34', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x79d1e526a990>]}
+[0m08:11:46.005010 [info ] [Thread-1 (]: 1 of 1 OK created sql view model main_staging.stg_suppliers .................... [[32mOK[0m in 0.14s]
+[0m08:11:46.005888 [debug] [Thread-1 (]: Finished running node model.northwind_dw.stg_suppliers
+[0m08:11:46.007632 [debug] [MainThread]: Using duckdb connection "master"
+[0m08:11:46.008134 [debug] [MainThread]: On master: BEGIN
+[0m08:11:46.008618 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m08:11:46.009405 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m08:11:46.009899 [debug] [MainThread]: On master: COMMIT
+[0m08:11:46.010415 [debug] [MainThread]: Using duckdb connection "master"
+[0m08:11:46.010882 [debug] [MainThread]: On master: COMMIT
+[0m08:11:46.011588 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m08:11:46.012182 [debug] [MainThread]: On master: Close
+[0m08:11:46.012827 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m08:11:46.013473 [debug] [MainThread]: Connection 'model.northwind_dw.stg_suppliers' was properly closed.
+[0m08:11:46.013985 [info ] [MainThread]: 
+[0m08:11:46.014640 [info ] [MainThread]: Finished running 1 view model in 0 hours 0 minutes and 0.38 seconds (0.38s).
+[0m08:11:46.015974 [debug] [MainThread]: Command end result
+[0m08:11:46.053882 [debug] [MainThread]: Wrote artifact WritableManifest to /workspaces/data_extract/target/manifest.json
+[0m08:11:46.056465 [debug] [MainThread]: Wrote artifact SemanticManifest to /workspaces/data_extract/target/semantic_manifest.json
+[0m08:11:46.058827 [debug] [MainThread]: Wrote artifact OsiDocument to /workspaces/data_extract/target/osi_document.json
+[0m08:11:46.067359 [debug] [MainThread]: Wrote artifact RunExecutionResult to /workspaces/data_extract/target/run_results.json
+[0m08:11:46.067791 [info ] [MainThread]: 
+[0m08:11:46.068401 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m08:11:46.068909 [info ] [MainThread]: 
+[0m08:11:46.069497 [info ] [MainThread]: Done. PASS=1 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=1
+[0m08:11:46.070668 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": true, "command_wall_clock_time": 1.9978102, "process_in_blocks": "0", "process_kernel_time": 0.384734, "process_mem_max_rss": "186044", "process_out_blocks": "3744", "process_user_time": 3.559043}
+[0m08:11:46.071317 [debug] [MainThread]: Command `dbt run` succeeded at 08:11:46.071163 after 2.00 seconds
+[0m08:11:46.071812 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x79d1e45a2570>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x79d1e5943890>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x79d1e4585770>]}
+[0m08:11:46.072337 [debug] [MainThread]: Flushing usage events
+[0m08:11:47.057484 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m08:26:40.736265 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x76f26109e120>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x76f262f58cd0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x76f25f897890>]}
+
+
+============================== 08:26:40.740658 | c9f7925a-6b55-479e-b65a-8e398d80176b ==============================
+[0m08:26:40.740658 [info ] [MainThread]: Running with dbt=1.12.7
+[0m08:26:40.741611 [debug] [MainThread]: running dbt with arguments {'indirect_selection': 'eager', 'partial_parse': 'True', 'maximum_seed_size_mib': '1', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'cache_selected_only': 'False', 'profiles_dir': '/workspaces/data_extract', 'introspect': 'True', 'printer_width': '80', 'log_cache_events': 'False', 'invocation_command': 'dbt run --select stg_suppliers', 'use_experimental_parser': 'False', 'fail_fast': 'False', 'log_format': 'default', 'target_path': 'None', 'warn_error': 'None', 'use_colors': 'True', 'static_parser': 'True', 'empty': 'False', 'log_path': '/workspaces/data_extract/logs', 'no_print': 'None', 'version_check': 'True', 'write_json': 'True', 'debug': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'hints_enabled': 'True'}
+[0m08:26:41.098633 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'c9f7925a-6b55-479e-b65a-8e398d80176b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x76f26368fe10>]}
+[0m08:26:41.217325 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'c9f7925a-6b55-479e-b65a-8e398d80176b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x76f25f890af0>]}
+[0m08:26:41.219698 [info ] [MainThread]: Registered adapter: duckdb=1.11.1
+[0m08:26:41.342878 [debug] [MainThread]: checksum: b0a56782480c7b64fd2304136f201a92265791ea20411a573454b046b3210e26, vars: {}, profile: northwind_dw, target: dev, version: 1.12.7
+[0m08:26:41.536262 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m08:26:41.537448 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m08:26:41.538081 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m08:26:41.560079 [warn ] [MainThread]: [[33mWARNING[0m]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 1 unused configuration paths:
+- models.northwind_dw.warehouse
+[0m08:26:41.566328 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'c9f7925a-6b55-479e-b65a-8e398d80176b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x76f25a5b6a50>]}
+[0m08:26:41.717661 [debug] [MainThread]: Wrote artifact WritableManifest to /workspaces/data_extract/target/manifest.json
+[0m08:26:41.720070 [debug] [MainThread]: Wrote artifact SemanticManifest to /workspaces/data_extract/target/semantic_manifest.json
+[0m08:26:41.734165 [debug] [MainThread]: Wrote artifact OsiDocument to /workspaces/data_extract/target/osi_document.json
+[0m08:26:41.743420 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'c9f7925a-6b55-479e-b65a-8e398d80176b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x76f25a3c99a0>]}
+[0m08:26:41.743971 [info ] [MainThread]: Found 1 model, 1 source, 512 macros
+[0m08:26:41.744677 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'c9f7925a-6b55-479e-b65a-8e398d80176b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x76f25a38fd90>]}
+[0m08:26:41.746793 [info ] [MainThread]: 
+[0m08:26:41.747357 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m08:26:41.747824 [info ] [MainThread]: 
+[0m08:26:41.748562 [debug] [MainThread]: Acquiring new duckdb connection 'master'
+[0m08:26:41.749647 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_northwind'
+[0m08:26:41.799547 [debug] [ThreadPool]: Using duckdb connection "list_northwind"
+[0m08:26:41.800377 [debug] [ThreadPool]: On list_northwind: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "connection_name": "list_northwind"} */
+
+    
+    select schema_name
+    from system.information_schema.schemata
+    
+    where lower(catalog_name) = '"northwind"'
+    
+  
+  
+[0m08:26:41.800870 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m08:26:41.833646 [debug] [ThreadPool]: SQL status: OK in 0.033 seconds
+[0m08:26:41.835132 [debug] [ThreadPool]: On list_northwind: Close
+[0m08:26:41.836095 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_northwind, now create_northwind_main_staging)
+[0m08:26:41.836774 [debug] [ThreadPool]: Creating schema "database: "northwind"
+schema: "main_staging"
+"
+[0m08:26:41.849658 [debug] [ThreadPool]: Using duckdb connection "create_northwind_main_staging"
+[0m08:26:41.850129 [debug] [ThreadPool]: On create_northwind_main_staging: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "connection_name": "create_northwind_main_staging"} */
+
+    
+        select type from duckdb_databases()
+        where lower(database_name)='northwind'
+        and type != 'duckdb'
+    
+  
+[0m08:26:41.850591 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m08:26:41.852368 [debug] [ThreadPool]: SQL status: OK in 0.002 seconds
+[0m08:26:41.854447 [debug] [ThreadPool]: Using duckdb connection "create_northwind_main_staging"
+[0m08:26:41.855146 [debug] [ThreadPool]: On create_northwind_main_staging: BEGIN
+[0m08:26:41.856128 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m08:26:41.856928 [debug] [ThreadPool]: Using duckdb connection "create_northwind_main_staging"
+[0m08:26:41.857684 [debug] [ThreadPool]: On create_northwind_main_staging: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "connection_name": "create_northwind_main_staging"} */
+
+    
+    
+        create schema if not exists "northwind"."main_staging"
+    
+[0m08:26:41.858823 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m08:26:41.860264 [debug] [ThreadPool]: On create_northwind_main_staging: COMMIT
+[0m08:26:41.861018 [debug] [ThreadPool]: Using duckdb connection "create_northwind_main_staging"
+[0m08:26:41.861802 [debug] [ThreadPool]: On create_northwind_main_staging: COMMIT
+[0m08:26:41.862707 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m08:26:41.863189 [debug] [ThreadPool]: On create_northwind_main_staging: Close
+[0m08:26:41.864695 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly create_northwind_main_staging, now list_northwind_main_staging)
+[0m08:26:41.869878 [debug] [ThreadPool]: Using duckdb connection "list_northwind_main_staging"
+[0m08:26:41.870386 [debug] [ThreadPool]: On list_northwind_main_staging: BEGIN
+[0m08:26:41.870820 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m08:26:41.871549 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m08:26:41.871975 [debug] [ThreadPool]: Using duckdb connection "list_northwind_main_staging"
+[0m08:26:41.872457 [debug] [ThreadPool]: On list_northwind_main_staging: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "connection_name": "list_northwind_main_staging"} */
+select
+      'northwind' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main_staging'
+    and lower(table_catalog) = 'northwind'
+  
+[0m08:26:41.880496 [debug] [ThreadPool]: SQL status: OK in 0.008 seconds
+[0m08:26:41.885816 [debug] [ThreadPool]: On list_northwind_main_staging: ROLLBACK
+[0m08:26:41.886794 [debug] [ThreadPool]: On list_northwind_main_staging: Close
+[0m08:26:41.888647 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'c9f7925a-6b55-479e-b65a-8e398d80176b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x76f25996bd40>]}
+[0m08:26:41.889572 [debug] [MainThread]: Using duckdb connection "master"
+[0m08:26:41.890306 [debug] [MainThread]: On master: BEGIN
+[0m08:26:41.890787 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m08:26:41.891621 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m08:26:41.892104 [debug] [MainThread]: On master: COMMIT
+[0m08:26:41.892608 [debug] [MainThread]: Using duckdb connection "master"
+[0m08:26:41.893007 [debug] [MainThread]: On master: COMMIT
+[0m08:26:41.893694 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m08:26:41.894111 [debug] [MainThread]: On master: Close
+[0m08:26:41.896856 [debug] [Thread-1 (]: Began running node model.northwind_dw.stg_suppliers
+[0m08:26:41.897552 [info ] [Thread-1 (]: 1 of 1 START sql view model main_staging.stg_suppliers ......................... [RUN]
+[0m08:26:41.898278 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly list_northwind_main_staging, now model.northwind_dw.stg_suppliers)
+[0m08:26:41.898796 [debug] [Thread-1 (]: Began compiling node model.northwind_dw.stg_suppliers
+[0m08:26:41.905752 [debug] [Thread-1 (]: Writing injected SQL for node "model.northwind_dw.stg_suppliers"
+[0m08:26:41.906755 [debug] [Thread-1 (]: Began executing node model.northwind_dw.stg_suppliers
+[0m08:26:41.908554 [debug] [Thread-1 (]: Using duckdb connection "model.northwind_dw.stg_suppliers"
+[0m08:26:41.909112 [debug] [Thread-1 (]: On model.northwind_dw.stg_suppliers: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "node_id": "model.northwind_dw.stg_suppliers"} */
+select database_name, type from duckdb_databases()
+[0m08:26:41.909672 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m08:26:41.910957 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m08:26:41.912402 [debug] [Thread-1 (]: Using duckdb connection "model.northwind_dw.stg_suppliers"
+[0m08:26:41.912957 [debug] [Thread-1 (]: On model.northwind_dw.stg_suppliers: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "node_id": "model.northwind_dw.stg_suppliers"} */
+
+                    select table_name, constraint_type from duckdb_constraints()
+                    where lower(database_name) = lower('northwind')
+                      and lower(schema_name) = lower('main_staging')
+                      and constraint_type in ('PRIMARY KEY', 'UNIQUE', 'FOREIGN KEY')
+                    
+[0m08:26:41.919382 [debug] [Thread-1 (]: SQL status: OK in 0.006 seconds
+[0m08:26:41.961583 [debug] [Thread-1 (]: Writing runtime sql for node "model.northwind_dw.stg_suppliers"
+[0m08:26:41.963203 [debug] [Thread-1 (]: Using duckdb connection "model.northwind_dw.stg_suppliers"
+[0m08:26:41.963992 [debug] [Thread-1 (]: On model.northwind_dw.stg_suppliers: BEGIN
+[0m08:26:41.964942 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m08:26:41.965572 [debug] [Thread-1 (]: Using duckdb connection "model.northwind_dw.stg_suppliers"
+[0m08:26:41.966108 [debug] [Thread-1 (]: On model.northwind_dw.stg_suppliers: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "node_id": "model.northwind_dw.stg_suppliers"} */
+
+  
+  create view "northwind"."main_staging"."stg_suppliers__dbt_tmp" as (
+    select
+    id as supplier_id,
+    company as supplier_company,
+    city,
+    state_province,
+    country_region
+from "northwind"."raw"."suppliers"
+  );
+
+[0m08:26:41.967345 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m08:26:41.973252 [debug] [Thread-1 (]: Using duckdb connection "model.northwind_dw.stg_suppliers"
+[0m08:26:41.973870 [debug] [Thread-1 (]: On model.northwind_dw.stg_suppliers: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "node_id": "model.northwind_dw.stg_suppliers"} */
+alter view "northwind"."main_staging"."stg_suppliers" rename to "stg_suppliers__dbt_backup"
+[0m08:26:41.976088 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m08:26:41.979916 [debug] [Thread-1 (]: Using duckdb connection "model.northwind_dw.stg_suppliers"
+[0m08:26:41.980832 [debug] [Thread-1 (]: On model.northwind_dw.stg_suppliers: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "node_id": "model.northwind_dw.stg_suppliers"} */
+alter view "northwind"."main_staging"."stg_suppliers__dbt_tmp" rename to "stg_suppliers"
+[0m08:26:41.982052 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m08:26:42.002119 [debug] [Thread-1 (]: On model.northwind_dw.stg_suppliers: COMMIT
+[0m08:26:42.002774 [debug] [Thread-1 (]: Using duckdb connection "model.northwind_dw.stg_suppliers"
+[0m08:26:42.003335 [debug] [Thread-1 (]: On model.northwind_dw.stg_suppliers: COMMIT
+[0m08:26:42.009812 [debug] [Thread-1 (]: SQL status: OK in 0.006 seconds
+[0m08:26:42.015928 [debug] [Thread-1 (]: Using duckdb connection "model.northwind_dw.stg_suppliers"
+[0m08:26:42.016469 [debug] [Thread-1 (]: On model.northwind_dw.stg_suppliers: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "node_id": "model.northwind_dw.stg_suppliers"} */
+
+      drop view if exists "northwind"."main_staging"."stg_suppliers__dbt_backup" cascade
+    
+[0m08:26:42.018946 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m08:26:42.021572 [debug] [Thread-1 (]: On model.northwind_dw.stg_suppliers: Close
+[0m08:26:42.023417 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'c9f7925a-6b55-479e-b65a-8e398d80176b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x76f2599f1c10>]}
+[0m08:26:42.024242 [info ] [Thread-1 (]: 1 of 1 OK created sql view model main_staging.stg_suppliers .................... [[32mOK[0m in 0.12s]
+[0m08:26:42.025134 [debug] [Thread-1 (]: Finished running node model.northwind_dw.stg_suppliers
+[0m08:26:42.027004 [debug] [MainThread]: Using duckdb connection "master"
+[0m08:26:42.027489 [debug] [MainThread]: On master: BEGIN
+[0m08:26:42.027898 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m08:26:42.028716 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m08:26:42.029187 [debug] [MainThread]: On master: COMMIT
+[0m08:26:42.029687 [debug] [MainThread]: Using duckdb connection "master"
+[0m08:26:42.030137 [debug] [MainThread]: On master: COMMIT
+[0m08:26:42.031016 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m08:26:42.031577 [debug] [MainThread]: On master: Close
+[0m08:26:42.032393 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m08:26:42.033595 [debug] [MainThread]: Connection 'model.northwind_dw.stg_suppliers' was properly closed.
+[0m08:26:42.034483 [info ] [MainThread]: 
+[0m08:26:42.035087 [info ] [MainThread]: Finished running 1 view model in 0 hours 0 minutes and 0.29 seconds (0.29s).
+[0m08:26:42.036063 [debug] [MainThread]: Command end result
+[0m08:26:42.070160 [debug] [MainThread]: Wrote artifact WritableManifest to /workspaces/data_extract/target/manifest.json
+[0m08:26:42.072549 [debug] [MainThread]: Wrote artifact SemanticManifest to /workspaces/data_extract/target/semantic_manifest.json
+[0m08:26:42.075622 [debug] [MainThread]: Wrote artifact OsiDocument to /workspaces/data_extract/target/osi_document.json
+[0m08:26:42.096138 [debug] [MainThread]: Wrote artifact RunExecutionResult to /workspaces/data_extract/target/run_results.json
+[0m08:26:42.097083 [info ] [MainThread]: 
+[0m08:26:42.097995 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m08:26:42.098531 [info ] [MainThread]: 
+[0m08:26:42.099094 [info ] [MainThread]: Done. PASS=1 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=1
+[0m08:26:42.100331 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": true, "command_wall_clock_time": 1.5064914, "process_in_blocks": "0", "process_kernel_time": 0.371425, "process_mem_max_rss": "181540", "process_out_blocks": "2576", "process_user_time": 3.282894}
+[0m08:26:42.100944 [debug] [MainThread]: Command `dbt run` succeeded at 08:26:42.100832 after 1.51 seconds
+[0m08:26:42.101497 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x76f259685180>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x76f259670ff0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x76f2596714f0>]}
+[0m08:26:42.101994 [debug] [MainThread]: Flushing usage events
+[0m08:26:43.038436 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m08:44:51.750641 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x76c5e5ebe120>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x76c5e7d9cb90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x76c5e46b7890>]}
+
+
+============================== 08:44:51.789080 | 01ac5df3-85be-4ff0-9a42-cde1dcec1570 ==============================
+[0m08:44:51.789080 [info ] [MainThread]: Running with dbt=1.12.7
+[0m08:44:51.789883 [debug] [MainThread]: running dbt with arguments {'maximum_seed_size_mib': '1', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'hints_enabled': 'True', 'empty': 'False', 'profiles_dir': '/workspaces/data_extract', 'partial_parse': 'True', 'introspect': 'True', 'log_format': 'default', 'invocation_command': 'dbt run', 'printer_width': '80', 'log_path': '/workspaces/data_extract/logs', 'version_check': 'True', 'static_parser': 'True', 'no_print': 'None', 'warn_error': 'None', 'indirect_selection': 'eager', 'fail_fast': 'False', 'quiet': 'False', 'log_cache_events': 'False', 'debug': 'False', 'use_experimental_parser': 'False', 'send_anonymous_usage_stats': 'True', 'write_json': 'True', 'cache_selected_only': 'False', 'target_path': 'None', 'use_colors': 'True'}
+[0m08:44:52.140564 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '01ac5df3-85be-4ff0-9a42-cde1dcec1570', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x76c5e84c7e10>]}
+[0m08:44:52.292152 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '01ac5df3-85be-4ff0-9a42-cde1dcec1570', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x76c5e46b0af0>]}
+[0m08:44:52.294916 [info ] [MainThread]: Registered adapter: duckdb=1.11.1
+[0m08:44:52.438297 [debug] [MainThread]: checksum: b0a56782480c7b64fd2304136f201a92265791ea20411a573454b046b3210e26, vars: {}, profile: northwind_dw, target: dev, version: 1.12.7
+[0m08:44:52.619686 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 3 files added, 0 files changed.
+[0m08:44:52.620386 [debug] [MainThread]: Partial parsing: added file: northwind_dw://models/staging/stg_shippers.sql
+[0m08:44:52.620965 [debug] [MainThread]: Partial parsing: added file: northwind_dw://models/staging/stg_employees.sql
+[0m08:44:52.621633 [debug] [MainThread]: Partial parsing: added file: northwind_dw://models/staging/stg_costomers.sql
+[0m08:44:52.936308 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+Compilation Error
+  Model 'model.northwind_dw.stg_costomers' (models/staging/stg_costomers.sql) depends on a source named 'raw.customer' which was not found
+[0m08:44:52.937668 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": false, "command_wall_clock_time": 1.2964792, "process_in_blocks": "4128", "process_kernel_time": 0.366591, "process_mem_max_rss": "144992", "process_out_blocks": "16", "process_user_time": 3.000726}
+[0m08:44:52.938339 [debug] [MainThread]: Command `dbt run` failed at 08:44:52.938174 after 1.30 seconds
+[0m08:44:52.938842 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x76c5df3d5b50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x76c5df3d5850>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x76c5df0495e0>]}
+[0m08:44:52.939360 [debug] [MainThread]: Flushing usage events
+[0m08:44:53.875685 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m09:01:06.358297 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x74877f29a120>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7487810c4b90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x74877daf3890>]}
+
+
+============================== 09:01:06.363476 | 9578e4be-f04c-4ef1-a7f7-83c383601793 ==============================
+[0m09:01:06.363476 [info ] [MainThread]: Running with dbt=1.12.7
+[0m09:01:06.364878 [debug] [MainThread]: running dbt with arguments {'maximum_seed_size_mib': '1', 'quiet': 'False', 'use_colors': 'True', 'empty': 'False', 'log_format': 'default', 'introspect': 'True', 'invocation_command': 'dbt run', 'use_experimental_parser': 'False', 'profiles_dir': '/workspaces/data_extract', 'partial_parse': 'True', 'debug': 'False', 'fail_fast': 'False', 'target_path': 'None', 'printer_width': '80', 'static_parser': 'True', 'warn_error': 'None', 'log_cache_events': 'False', 'send_anonymous_usage_stats': 'True', 'hints_enabled': 'True', 'version_check': 'True', 'no_print': 'None', 'log_path': '/workspaces/data_extract/logs', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'write_json': 'True', 'indirect_selection': 'eager', 'cache_selected_only': 'False'}
+[0m09:01:06.741645 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '9578e4be-f04c-4ef1-a7f7-83c383601793', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7487817efe10>]}
+[0m09:01:06.847230 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '9578e4be-f04c-4ef1-a7f7-83c383601793', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x74877daecaf0>]}
+[0m09:01:06.849800 [info ] [MainThread]: Registered adapter: duckdb=1.11.1
+[0m09:01:06.974491 [debug] [MainThread]: checksum: b0a56782480c7b64fd2304136f201a92265791ea20411a573454b046b3210e26, vars: {}, profile: northwind_dw, target: dev, version: 1.12.7
+[0m09:01:07.131113 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 3 files added, 1 files changed.
+[0m09:01:07.131833 [debug] [MainThread]: Partial parsing: added file: northwind_dw://models/staging/stg_costomers.sql
+[0m09:01:07.132326 [debug] [MainThread]: Partial parsing: added file: northwind_dw://models/staging/stg_shippers.sql
+[0m09:01:07.132795 [debug] [MainThread]: Partial parsing: added file: northwind_dw://models/staging/stg_employees.sql
+[0m09:01:07.133520 [debug] [MainThread]: Partial parsing: updated file: northwind_dw://models/staging/_sources.yml
+[0m09:01:07.646127 [warn ] [MainThread]: [[33mWARNING[0m]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 1 unused configuration paths:
+- models.northwind_dw.warehouse
+[0m09:01:07.650918 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '9578e4be-f04c-4ef1-a7f7-83c383601793', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x748777c3c450>]}
+[0m09:01:07.801353 [debug] [MainThread]: Wrote artifact WritableManifest to /workspaces/data_extract/target/manifest.json
+[0m09:01:07.803857 [debug] [MainThread]: Wrote artifact SemanticManifest to /workspaces/data_extract/target/semantic_manifest.json
+[0m09:01:07.818912 [debug] [MainThread]: Wrote artifact OsiDocument to /workspaces/data_extract/target/osi_document.json
+[0m09:01:07.828717 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '9578e4be-f04c-4ef1-a7f7-83c383601793', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x748777db1400>]}
+[0m09:01:07.829538 [info ] [MainThread]: Found 4 models, 4 sources, 512 macros
+[0m09:01:07.830177 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '9578e4be-f04c-4ef1-a7f7-83c383601793', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x748777c28910>]}
+[0m09:01:07.832672 [info ] [MainThread]: 
+[0m09:01:07.833260 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m09:01:07.833774 [info ] [MainThread]: 
+[0m09:01:07.834558 [debug] [MainThread]: Acquiring new duckdb connection 'master'
+[0m09:01:07.841649 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_northwind'
+[0m09:01:07.946670 [debug] [ThreadPool]: Using duckdb connection "list_northwind"
+[0m09:01:07.947298 [debug] [ThreadPool]: On list_northwind: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "connection_name": "list_northwind"} */
+
+    
+    select schema_name
+    from system.information_schema.schemata
+    
+    where lower(catalog_name) = '"northwind"'
+    
+  
+  
+[0m09:01:07.947797 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m09:01:07.981284 [debug] [ThreadPool]: SQL status: OK in 0.033 seconds
+[0m09:01:07.982796 [debug] [ThreadPool]: On list_northwind: Close
+[0m09:01:07.983768 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_northwind, now create_northwind_main_staging)
+[0m09:01:07.984419 [debug] [ThreadPool]: Creating schema "database: "northwind"
+schema: "main_staging"
+"
+[0m09:01:07.992888 [debug] [ThreadPool]: Using duckdb connection "create_northwind_main_staging"
+[0m09:01:07.993397 [debug] [ThreadPool]: On create_northwind_main_staging: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "connection_name": "create_northwind_main_staging"} */
+
+    
+        select type from duckdb_databases()
+        where lower(database_name)='northwind'
+        and type != 'duckdb'
+    
+  
+[0m09:01:07.993888 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m09:01:07.995193 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m09:01:07.996469 [debug] [ThreadPool]: Using duckdb connection "create_northwind_main_staging"
+[0m09:01:07.996897 [debug] [ThreadPool]: On create_northwind_main_staging: BEGIN
+[0m09:01:07.997585 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m09:01:07.998004 [debug] [ThreadPool]: Using duckdb connection "create_northwind_main_staging"
+[0m09:01:07.998494 [debug] [ThreadPool]: On create_northwind_main_staging: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "connection_name": "create_northwind_main_staging"} */
+
+    
+    
+        create schema if not exists "northwind"."main_staging"
+    
+[0m09:01:07.999245 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m09:01:08.000110 [debug] [ThreadPool]: On create_northwind_main_staging: COMMIT
+[0m09:01:08.000579 [debug] [ThreadPool]: Using duckdb connection "create_northwind_main_staging"
+[0m09:01:08.001025 [debug] [ThreadPool]: On create_northwind_main_staging: COMMIT
+[0m09:01:08.001743 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m09:01:08.002179 [debug] [ThreadPool]: On create_northwind_main_staging: Close
+[0m09:01:08.003894 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly create_northwind_main_staging, now list_northwind_main_staging)
+[0m09:01:08.009255 [debug] [ThreadPool]: Using duckdb connection "list_northwind_main_staging"
+[0m09:01:08.009702 [debug] [ThreadPool]: On list_northwind_main_staging: BEGIN
+[0m09:01:08.010121 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m09:01:08.010884 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m09:01:08.011430 [debug] [ThreadPool]: Using duckdb connection "list_northwind_main_staging"
+[0m09:01:08.012075 [debug] [ThreadPool]: On list_northwind_main_staging: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "connection_name": "list_northwind_main_staging"} */
+select
+      'northwind' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main_staging'
+    and lower(table_catalog) = 'northwind'
+  
+[0m09:01:08.016323 [debug] [ThreadPool]: SQL status: OK in 0.004 seconds
+[0m09:01:08.018633 [debug] [ThreadPool]: On list_northwind_main_staging: ROLLBACK
+[0m09:01:08.019563 [debug] [ThreadPool]: On list_northwind_main_staging: Close
+[0m09:01:08.021729 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '9578e4be-f04c-4ef1-a7f7-83c383601793', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7487772bcc80>]}
+[0m09:01:08.022471 [debug] [MainThread]: Using duckdb connection "master"
+[0m09:01:08.022943 [debug] [MainThread]: On master: BEGIN
+[0m09:01:08.023452 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m09:01:08.024260 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m09:01:08.024763 [debug] [MainThread]: On master: COMMIT
+[0m09:01:08.025257 [debug] [MainThread]: Using duckdb connection "master"
+[0m09:01:08.025707 [debug] [MainThread]: On master: COMMIT
+[0m09:01:08.026371 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m09:01:08.026832 [debug] [MainThread]: On master: Close
+[0m09:01:08.029619 [debug] [Thread-1 (]: Began running node model.northwind_dw.stg_costomers
+[0m09:01:08.030338 [info ] [Thread-1 (]: 1 of 4 START sql view model main_staging.stg_costomers ......................... [RUN]
+[0m09:01:08.031071 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly list_northwind_main_staging, now model.northwind_dw.stg_costomers)
+[0m09:01:08.031657 [debug] [Thread-1 (]: Began compiling node model.northwind_dw.stg_costomers
+[0m09:01:08.038404 [debug] [Thread-1 (]: Writing injected SQL for node "model.northwind_dw.stg_costomers"
+[0m09:01:08.040380 [debug] [Thread-1 (]: Began executing node model.northwind_dw.stg_costomers
+[0m09:01:08.041621 [debug] [Thread-1 (]: Using duckdb connection "model.northwind_dw.stg_costomers"
+[0m09:01:08.042171 [debug] [Thread-1 (]: On model.northwind_dw.stg_costomers: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "node_id": "model.northwind_dw.stg_costomers"} */
+select database_name, type from duckdb_databases()
+[0m09:01:08.042709 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m09:01:08.043871 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m09:01:08.045150 [debug] [Thread-1 (]: Using duckdb connection "model.northwind_dw.stg_costomers"
+[0m09:01:08.045714 [debug] [Thread-1 (]: On model.northwind_dw.stg_costomers: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "node_id": "model.northwind_dw.stg_costomers"} */
+
+                    select table_name, constraint_type from duckdb_constraints()
+                    where lower(database_name) = lower('northwind')
+                      and lower(schema_name) = lower('main_staging')
+                      and constraint_type in ('PRIMARY KEY', 'UNIQUE', 'FOREIGN KEY')
+                    
+[0m09:01:08.051940 [debug] [Thread-1 (]: SQL status: OK in 0.006 seconds
+[0m09:01:08.086759 [debug] [Thread-1 (]: Writing runtime sql for node "model.northwind_dw.stg_costomers"
+[0m09:01:08.087664 [debug] [Thread-1 (]: Using duckdb connection "model.northwind_dw.stg_costomers"
+[0m09:01:08.088176 [debug] [Thread-1 (]: On model.northwind_dw.stg_costomers: BEGIN
+[0m09:01:08.089021 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m09:01:08.089574 [debug] [Thread-1 (]: Using duckdb connection "model.northwind_dw.stg_costomers"
+[0m09:01:08.090078 [debug] [Thread-1 (]: On model.northwind_dw.stg_costomers: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "node_id": "model.northwind_dw.stg_costomers"} */
+
+  
+  create view "northwind"."main_staging"."stg_costomers__dbt_tmp" as (
+    select distinct
+    id as customer_id,
+    company,
+    last_name,
+    first_name,
+    email_address,
+    job_title,
+    business_phone,
+    mobile_phone,
+    fax_number,
+    address,
+    city,
+    state_province,
+    zip_postal_code,
+    country_region,
+    web_page,
+    notes,
+    attachments
+from "northwind"."raw"."customer"
+  );
+
+[0m09:01:08.091405 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m09:01:08.100692 [debug] [Thread-1 (]: Using duckdb connection "model.northwind_dw.stg_costomers"
+[0m09:01:08.101504 [debug] [Thread-1 (]: On model.northwind_dw.stg_costomers: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "node_id": "model.northwind_dw.stg_costomers"} */
+alter view "northwind"."main_staging"."stg_costomers__dbt_tmp" rename to "stg_costomers"
+[0m09:01:08.102795 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m09:01:08.116236 [debug] [Thread-1 (]: On model.northwind_dw.stg_costomers: COMMIT
+[0m09:01:08.116760 [debug] [Thread-1 (]: Using duckdb connection "model.northwind_dw.stg_costomers"
+[0m09:01:08.117280 [debug] [Thread-1 (]: On model.northwind_dw.stg_costomers: COMMIT
+[0m09:01:08.145776 [debug] [Thread-1 (]: SQL status: OK in 0.028 seconds
+[0m09:01:08.151573 [debug] [Thread-1 (]: Using duckdb connection "model.northwind_dw.stg_costomers"
+[0m09:01:08.152100 [debug] [Thread-1 (]: On model.northwind_dw.stg_costomers: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "node_id": "model.northwind_dw.stg_costomers"} */
+
+      drop view if exists "northwind"."main_staging"."stg_costomers__dbt_backup" cascade
+    
+[0m09:01:08.153125 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m09:01:08.155699 [debug] [Thread-1 (]: On model.northwind_dw.stg_costomers: Close
+[0m09:01:08.158044 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '9578e4be-f04c-4ef1-a7f7-83c383601793', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x748777d7bad0>]}
+[0m09:01:08.158856 [info ] [Thread-1 (]: 1 of 4 OK created sql view model main_staging.stg_costomers .................... [[32mOK[0m in 0.13s]
+[0m09:01:08.159734 [debug] [Thread-1 (]: Finished running node model.northwind_dw.stg_costomers
+[0m09:01:08.160319 [debug] [Thread-1 (]: Began running node model.northwind_dw.stg_employees
+[0m09:01:08.160988 [info ] [Thread-1 (]: 2 of 4 START sql view model main_staging.stg_employees ......................... [RUN]
+[0m09:01:08.161681 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.northwind_dw.stg_costomers, now model.northwind_dw.stg_employees)
+[0m09:01:08.162182 [debug] [Thread-1 (]: Began compiling node model.northwind_dw.stg_employees
+[0m09:01:08.164199 [debug] [Thread-1 (]: Writing injected SQL for node "model.northwind_dw.stg_employees"
+[0m09:01:08.165023 [debug] [Thread-1 (]: Began executing node model.northwind_dw.stg_employees
+[0m09:01:08.169153 [debug] [Thread-1 (]: Writing runtime sql for node "model.northwind_dw.stg_employees"
+[0m09:01:08.169913 [debug] [Thread-1 (]: Using duckdb connection "model.northwind_dw.stg_employees"
+[0m09:01:08.170447 [debug] [Thread-1 (]: On model.northwind_dw.stg_employees: BEGIN
+[0m09:01:08.170928 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m09:01:08.171736 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m09:01:08.172257 [debug] [Thread-1 (]: Using duckdb connection "model.northwind_dw.stg_employees"
+[0m09:01:08.172771 [debug] [Thread-1 (]: On model.northwind_dw.stg_employees: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "node_id": "model.northwind_dw.stg_employees"} */
+
+  
+  create view "northwind"."main_staging"."stg_employees__dbt_tmp" as (
+    select distinct
+    id as employee_id
+    company,
+    last_name,
+    first_name,
+    email_address,
+    job_title,
+    business_phone,
+    mobile_phone,
+    fax_number,
+    address,
+    city,
+    state_province,
+    zip_postal_code,
+    country_region,
+    web_page,
+    notes,
+    attachments
+from "northwind"."raw"."employees"
+  );
+
+[0m09:01:08.173701 [debug] [Thread-1 (]: DuckDB adapter: duckdb error: Parser Error: syntax error at or near "company"
+
+LINE 7:     company,
+            ^^^^^^^
+[0m09:01:08.174258 [debug] [Thread-1 (]: DuckDB adapter: Error running SQL: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "node_id": "model.northwind_dw.stg_employees"} */
+
+  
+  create view "northwind"."main_staging"."stg_employees__dbt_tmp" as (
+    select distinct
+    id as employee_id
+    company,
+    last_name,
+    first_name,
+    email_address,
+    job_title,
+    business_phone,
+    mobile_phone,
+    fax_number,
+    address,
+    city,
+    state_province,
+    zip_postal_code,
+    country_region,
+    web_page,
+    notes,
+    attachments
+from "northwind"."raw"."employees"
+  );
+
+[0m09:01:08.174775 [debug] [Thread-1 (]: DuckDB adapter: Rolling back transaction.
+[0m09:01:08.175280 [debug] [Thread-1 (]: On model.northwind_dw.stg_employees: ROLLBACK
+[0m09:01:08.176096 [debug] [Thread-1 (]: On model.northwind_dw.stg_employees: Close
+[0m09:01:08.198048 [debug] [Thread-1 (]: Runtime Error in model stg_employees (models/staging/stg_employees.sql)
+  Parser Error: syntax error at or near "company"
+  
+  LINE 7:     company,
+              ^^^^^^^
+[0m09:01:08.198847 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '9578e4be-f04c-4ef1-a7f7-83c383601793', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x748774718f70>]}
+[0m09:01:08.199651 [error] [Thread-1 (]: 2 of 4 ERROR creating sql view model main_staging.stg_employees ................ [[31mERROR[0m in 0.04s]
+[0m09:01:08.200497 [debug] [Thread-1 (]: Finished running node model.northwind_dw.stg_employees
+[0m09:01:08.201042 [debug] [Thread-1 (]: Began running node model.northwind_dw.stg_shippers
+[0m09:01:08.202404 [info ] [Thread-1 (]: 3 of 4 START sql view model main_staging.stg_shippers .......................... [RUN]
+[0m09:01:08.203101 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.northwind_dw.stg_employees, now model.northwind_dw.stg_shippers)
+[0m09:01:08.201804 [debug] [Thread-4 (]: Marking all children of 'model.northwind_dw.stg_employees' to be skipped because of status 'error'.  Reason: Runtime Error in model stg_employees (models/staging/stg_employees.sql)
+  Parser Error: syntax error at or near "company"
+  
+  LINE 7:     company,
+              ^^^^^^^.
+[0m09:01:08.203676 [debug] [Thread-1 (]: Began compiling node model.northwind_dw.stg_shippers
+[0m09:01:08.207465 [debug] [Thread-1 (]: Writing injected SQL for node "model.northwind_dw.stg_shippers"
+[0m09:01:08.208413 [debug] [Thread-1 (]: Began executing node model.northwind_dw.stg_shippers
+[0m09:01:08.211492 [debug] [Thread-1 (]: Writing runtime sql for node "model.northwind_dw.stg_shippers"
+[0m09:01:08.212276 [debug] [Thread-1 (]: Using duckdb connection "model.northwind_dw.stg_shippers"
+[0m09:01:08.212844 [debug] [Thread-1 (]: On model.northwind_dw.stg_shippers: BEGIN
+[0m09:01:08.213356 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m09:01:08.214274 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m09:01:08.214775 [debug] [Thread-1 (]: Using duckdb connection "model.northwind_dw.stg_shippers"
+[0m09:01:08.215302 [debug] [Thread-1 (]: On model.northwind_dw.stg_shippers: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "node_id": "model.northwind_dw.stg_shippers"} */
+
+  
+  create view "northwind"."main_staging"."stg_shippers__dbt_tmp" as (
+    select distinct
+    id as shipper_id,
+    company as shipper_company,
+    last_name,
+    first_name,
+    email_address,
+    job_title,
+    business_phone,
+    mobile_phone,
+    fax_number,
+    address,
+    city,
+    state_province,
+    zip_postal_code,
+    country_region,
+    web_page,
+    notes,
+    attachments
+from "northwind"."raw"."shippers"
+  );
+
+[0m09:01:08.216582 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m09:01:08.218924 [debug] [Thread-1 (]: Using duckdb connection "model.northwind_dw.stg_shippers"
+[0m09:01:08.219499 [debug] [Thread-1 (]: On model.northwind_dw.stg_shippers: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "node_id": "model.northwind_dw.stg_shippers"} */
+alter view "northwind"."main_staging"."stg_shippers__dbt_tmp" rename to "stg_shippers"
+[0m09:01:08.220367 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m09:01:08.222000 [debug] [Thread-1 (]: On model.northwind_dw.stg_shippers: COMMIT
+[0m09:01:08.222536 [debug] [Thread-1 (]: Using duckdb connection "model.northwind_dw.stg_shippers"
+[0m09:01:08.223019 [debug] [Thread-1 (]: On model.northwind_dw.stg_shippers: COMMIT
+[0m09:01:08.225889 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m09:01:08.227591 [debug] [Thread-1 (]: Using duckdb connection "model.northwind_dw.stg_shippers"
+[0m09:01:08.228106 [debug] [Thread-1 (]: On model.northwind_dw.stg_shippers: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "node_id": "model.northwind_dw.stg_shippers"} */
+
+      drop view if exists "northwind"."main_staging"."stg_shippers__dbt_backup" cascade
+    
+[0m09:01:08.228934 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m09:01:08.230296 [debug] [Thread-1 (]: On model.northwind_dw.stg_shippers: Close
+[0m09:01:08.230962 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '9578e4be-f04c-4ef1-a7f7-83c383601793', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x74877470b930>]}
+[0m09:01:08.231709 [info ] [Thread-1 (]: 3 of 4 OK created sql view model main_staging.stg_shippers ..................... [[32mOK[0m in 0.03s]
+[0m09:01:08.232621 [debug] [Thread-1 (]: Finished running node model.northwind_dw.stg_shippers
+[0m09:01:08.233431 [debug] [Thread-1 (]: Began running node model.northwind_dw.stg_suppliers
+[0m09:01:08.234490 [info ] [Thread-1 (]: 4 of 4 START sql view model main_staging.stg_suppliers ......................... [RUN]
+[0m09:01:08.235325 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.northwind_dw.stg_shippers, now model.northwind_dw.stg_suppliers)
+[0m09:01:08.236101 [debug] [Thread-1 (]: Began compiling node model.northwind_dw.stg_suppliers
+[0m09:01:08.239183 [debug] [Thread-1 (]: Writing injected SQL for node "model.northwind_dw.stg_suppliers"
+[0m09:01:08.240254 [debug] [Thread-1 (]: Began executing node model.northwind_dw.stg_suppliers
+[0m09:01:08.245747 [debug] [Thread-1 (]: Writing runtime sql for node "model.northwind_dw.stg_suppliers"
+[0m09:01:08.246817 [debug] [Thread-1 (]: Using duckdb connection "model.northwind_dw.stg_suppliers"
+[0m09:01:08.247466 [debug] [Thread-1 (]: On model.northwind_dw.stg_suppliers: BEGIN
+[0m09:01:08.247959 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m09:01:08.248821 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m09:01:08.249373 [debug] [Thread-1 (]: Using duckdb connection "model.northwind_dw.stg_suppliers"
+[0m09:01:08.249888 [debug] [Thread-1 (]: On model.northwind_dw.stg_suppliers: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "node_id": "model.northwind_dw.stg_suppliers"} */
+
+  
+  create view "northwind"."main_staging"."stg_suppliers__dbt_tmp" as (
+    select
+    id as supplier_id,
+    company as supplier_company,
+    city,
+    state_province,
+    country_region
+from "northwind"."raw"."suppliers"
+  );
+
+[0m09:01:08.250953 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m09:01:08.253175 [debug] [Thread-1 (]: Using duckdb connection "model.northwind_dw.stg_suppliers"
+[0m09:01:08.253754 [debug] [Thread-1 (]: On model.northwind_dw.stg_suppliers: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "node_id": "model.northwind_dw.stg_suppliers"} */
+alter view "northwind"."main_staging"."stg_suppliers" rename to "stg_suppliers__dbt_backup"
+[0m09:01:08.254599 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m09:01:08.256734 [debug] [Thread-1 (]: Using duckdb connection "model.northwind_dw.stg_suppliers"
+[0m09:01:08.257300 [debug] [Thread-1 (]: On model.northwind_dw.stg_suppliers: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "node_id": "model.northwind_dw.stg_suppliers"} */
+alter view "northwind"."main_staging"."stg_suppliers__dbt_tmp" rename to "stg_suppliers"
+[0m09:01:08.258112 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m09:01:08.262264 [debug] [Thread-1 (]: On model.northwind_dw.stg_suppliers: COMMIT
+[0m09:01:08.262783 [debug] [Thread-1 (]: Using duckdb connection "model.northwind_dw.stg_suppliers"
+[0m09:01:08.263299 [debug] [Thread-1 (]: On model.northwind_dw.stg_suppliers: COMMIT
+[0m09:01:08.266624 [debug] [Thread-1 (]: SQL status: OK in 0.003 seconds
+[0m09:01:08.268426 [debug] [Thread-1 (]: Using duckdb connection "model.northwind_dw.stg_suppliers"
+[0m09:01:08.268946 [debug] [Thread-1 (]: On model.northwind_dw.stg_suppliers: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "node_id": "model.northwind_dw.stg_suppliers"} */
+
+      drop view if exists "northwind"."main_staging"."stg_suppliers__dbt_backup" cascade
+    
+[0m09:01:08.272052 [debug] [Thread-1 (]: SQL status: OK in 0.003 seconds
+[0m09:01:08.273671 [debug] [Thread-1 (]: On model.northwind_dw.stg_suppliers: Close
+[0m09:01:08.274397 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '9578e4be-f04c-4ef1-a7f7-83c383601793', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7487747d63d0>]}
+[0m09:01:08.275122 [info ] [Thread-1 (]: 4 of 4 OK created sql view model main_staging.stg_suppliers .................... [[32mOK[0m in 0.04s]
+[0m09:01:08.275961 [debug] [Thread-1 (]: Finished running node model.northwind_dw.stg_suppliers
+[0m09:01:08.277688 [debug] [MainThread]: Using duckdb connection "master"
+[0m09:01:08.278133 [debug] [MainThread]: On master: BEGIN
+[0m09:01:08.278600 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m09:01:08.279364 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m09:01:08.279791 [debug] [MainThread]: On master: COMMIT
+[0m09:01:08.280257 [debug] [MainThread]: Using duckdb connection "master"
+[0m09:01:08.280697 [debug] [MainThread]: On master: COMMIT
+[0m09:01:08.281512 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m09:01:08.281945 [debug] [MainThread]: On master: Close
+[0m09:01:08.283036 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m09:01:08.283797 [debug] [MainThread]: Connection 'model.northwind_dw.stg_suppliers' was properly closed.
+[0m09:01:08.284547 [info ] [MainThread]: 
+[0m09:01:08.285143 [info ] [MainThread]: Finished running 4 view models in 0 hours 0 minutes and 0.45 seconds (0.45s).
+[0m09:01:08.286632 [debug] [MainThread]: Command end result
+[0m09:01:08.327288 [debug] [MainThread]: Wrote artifact WritableManifest to /workspaces/data_extract/target/manifest.json
+[0m09:01:08.330654 [debug] [MainThread]: Wrote artifact SemanticManifest to /workspaces/data_extract/target/semantic_manifest.json
+[0m09:01:08.333007 [debug] [MainThread]: Wrote artifact OsiDocument to /workspaces/data_extract/target/osi_document.json
+[0m09:01:08.345940 [debug] [MainThread]: Wrote artifact RunExecutionResult to /workspaces/data_extract/target/run_results.json
+[0m09:01:08.346707 [info ] [MainThread]: 
+[0m09:01:08.347519 [info ] [MainThread]: [31mCompleted with 1 error, 0 partial successes, and 0 warnings:[0m
+[0m09:01:08.348233 [info ] [MainThread]: 
+[0m09:01:08.348942 [error] [MainThread]: [[31mERROR[0m]: in model stg_employees (models/staging/stg_employees.sql)
+[0m09:01:08.349565 [error] [MainThread]:   Runtime Error in model stg_employees (models/staging/stg_employees.sql)
+  Parser Error: syntax error at or near "company"
+  
+  LINE 7:     company,
+              ^^^^^^^
+[0m09:01:08.350028 [info ] [MainThread]: 
+[0m09:01:08.350660 [info ] [MainThread]:   compiled code at target/compiled/northwind_dw/models/staging/stg_employees.sql
+[0m09:01:08.351142 [info ] [MainThread]: 
+[0m09:01:08.351741 [info ] [MainThread]: Done. PASS=3 WARN=0 ERROR=1 SKIP=0 NO-OP=0 REUSED=0 TOTAL=4
+[0m09:01:08.352912 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": false, "command_wall_clock_time": 2.1522558, "process_in_blocks": "1144", "process_kernel_time": 0.396608, "process_mem_max_rss": "191776", "process_out_blocks": "3928", "process_user_time": 3.622026}
+[0m09:01:08.353709 [debug] [MainThread]: Command `dbt run` failed at 09:01:08.353549 after 2.15 seconds
+[0m09:01:08.354275 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x74877d960590>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x748782d6a580>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x748777030350>]}
+[0m09:01:08.354794 [debug] [MainThread]: Flushing usage events
+[0m09:01:09.503124 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m09:01:50.185993 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7cff988be120>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7cff9a7a0cd0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7cff970b7890>]}
+
+
+============================== 09:01:50.191955 | 1794fa10-4d75-4bb6-9fdb-8b59073b9441 ==============================
+[0m09:01:50.191955 [info ] [MainThread]: Running with dbt=1.12.7
+[0m09:01:50.193325 [debug] [MainThread]: running dbt with arguments {'log_cache_events': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'cache_selected_only': 'False', 'write_json': 'True', 'target_path': 'None', 'profiles_dir': '/workspaces/data_extract', 'fail_fast': 'False', 'introspect': 'True', 'version_check': 'True', 'debug': 'False', 'printer_width': '80', 'empty': 'False', 'use_colors': 'True', 'no_print': 'None', 'indirect_selection': 'eager', 'maximum_seed_size_mib': '1', 'static_parser': 'True', 'quiet': 'False', 'partial_parse': 'True', 'invocation_command': 'dbt run', 'use_experimental_parser': 'False', 'log_path': '/workspaces/data_extract/logs', 'log_format': 'default', 'hints_enabled': 'True', 'warn_error': 'None', 'send_anonymous_usage_stats': 'True'}
+[0m09:01:50.583985 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '1794fa10-4d75-4bb6-9fdb-8b59073b9441', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7cff9aecbe10>]}
+[0m09:01:50.698436 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '1794fa10-4d75-4bb6-9fdb-8b59073b9441', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7cff970b0af0>]}
+[0m09:01:50.701064 [info ] [MainThread]: Registered adapter: duckdb=1.11.1
+[0m09:01:50.826464 [debug] [MainThread]: checksum: b0a56782480c7b64fd2304136f201a92265791ea20411a573454b046b3210e26, vars: {}, profile: northwind_dw, target: dev, version: 1.12.7
+[0m09:01:50.964102 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 1 files changed.
+[0m09:01:50.964924 [debug] [MainThread]: Partial parsing: updated file: northwind_dw://models/staging/stg_employees.sql
+[0m09:01:51.367024 [warn ] [MainThread]: [[33mWARNING[0m]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 1 unused configuration paths:
+- models.northwind_dw.warehouse
+[0m09:01:51.371718 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '1794fa10-4d75-4bb6-9fdb-8b59073b9441', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7cff91de5750>]}
+[0m09:01:51.490310 [debug] [MainThread]: Wrote artifact WritableManifest to /workspaces/data_extract/target/manifest.json
+[0m09:01:51.493702 [debug] [MainThread]: Wrote artifact SemanticManifest to /workspaces/data_extract/target/semantic_manifest.json
+[0m09:01:51.509443 [debug] [MainThread]: Wrote artifact OsiDocument to /workspaces/data_extract/target/osi_document.json
+[0m09:01:51.517943 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '1794fa10-4d75-4bb6-9fdb-8b59073b9441', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7cff9141f6b0>]}
+[0m09:01:51.518942 [info ] [MainThread]: Found 4 models, 4 sources, 512 macros
+[0m09:01:51.519737 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '1794fa10-4d75-4bb6-9fdb-8b59073b9441', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7cff91485d30>]}
+[0m09:01:51.523663 [info ] [MainThread]: 
+[0m09:01:51.524418 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m09:01:51.525060 [info ] [MainThread]: 
+[0m09:01:51.526074 [debug] [MainThread]: Acquiring new duckdb connection 'master'
+[0m09:01:51.535459 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_northwind'
+[0m09:01:51.594919 [debug] [ThreadPool]: Using duckdb connection "list_northwind"
+[0m09:01:51.595895 [debug] [ThreadPool]: On list_northwind: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "connection_name": "list_northwind"} */
+
+    
+    select schema_name
+    from system.information_schema.schemata
+    
+    where lower(catalog_name) = '"northwind"'
+    
+  
+  
+[0m09:01:51.596695 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m09:01:51.627761 [debug] [ThreadPool]: SQL status: OK in 0.031 seconds
+[0m09:01:51.629268 [debug] [ThreadPool]: On list_northwind: Close
+[0m09:01:51.630351 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_northwind, now create_northwind_main_staging)
+[0m09:01:51.631016 [debug] [ThreadPool]: Creating schema "database: "northwind"
+schema: "main_staging"
+"
+[0m09:01:51.643807 [debug] [ThreadPool]: Using duckdb connection "create_northwind_main_staging"
+[0m09:01:51.644358 [debug] [ThreadPool]: On create_northwind_main_staging: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "connection_name": "create_northwind_main_staging"} */
+
+    
+        select type from duckdb_databases()
+        where lower(database_name)='northwind'
+        and type != 'duckdb'
+    
+  
+[0m09:01:51.644835 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m09:01:51.646280 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m09:01:51.647583 [debug] [ThreadPool]: Using duckdb connection "create_northwind_main_staging"
+[0m09:01:51.648038 [debug] [ThreadPool]: On create_northwind_main_staging: BEGIN
+[0m09:01:51.648751 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m09:01:51.649169 [debug] [ThreadPool]: Using duckdb connection "create_northwind_main_staging"
+[0m09:01:51.649644 [debug] [ThreadPool]: On create_northwind_main_staging: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "connection_name": "create_northwind_main_staging"} */
+
+    
+    
+        create schema if not exists "northwind"."main_staging"
+    
+[0m09:01:51.650387 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m09:01:51.651318 [debug] [ThreadPool]: On create_northwind_main_staging: COMMIT
+[0m09:01:51.651761 [debug] [ThreadPool]: Using duckdb connection "create_northwind_main_staging"
+[0m09:01:51.652186 [debug] [ThreadPool]: On create_northwind_main_staging: COMMIT
+[0m09:01:51.652875 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m09:01:51.653349 [debug] [ThreadPool]: On create_northwind_main_staging: Close
+[0m09:01:51.655029 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly create_northwind_main_staging, now list_northwind_main_staging)
+[0m09:01:51.660464 [debug] [ThreadPool]: Using duckdb connection "list_northwind_main_staging"
+[0m09:01:51.660910 [debug] [ThreadPool]: On list_northwind_main_staging: BEGIN
+[0m09:01:51.661381 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m09:01:51.662113 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m09:01:51.662577 [debug] [ThreadPool]: Using duckdb connection "list_northwind_main_staging"
+[0m09:01:51.663051 [debug] [ThreadPool]: On list_northwind_main_staging: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "connection_name": "list_northwind_main_staging"} */
+select
+      'northwind' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main_staging'
+    and lower(table_catalog) = 'northwind'
+  
+[0m09:01:51.666133 [debug] [ThreadPool]: SQL status: OK in 0.003 seconds
+[0m09:01:51.668130 [debug] [ThreadPool]: On list_northwind_main_staging: ROLLBACK
+[0m09:01:51.669066 [debug] [ThreadPool]: On list_northwind_main_staging: Close
+[0m09:01:51.670974 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '1794fa10-4d75-4bb6-9fdb-8b59073b9441', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7cff90939640>]}
+[0m09:01:51.671618 [debug] [MainThread]: Using duckdb connection "master"
+[0m09:01:51.672050 [debug] [MainThread]: On master: BEGIN
+[0m09:01:51.672543 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m09:01:51.673339 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m09:01:51.673772 [debug] [MainThread]: On master: COMMIT
+[0m09:01:51.674233 [debug] [MainThread]: Using duckdb connection "master"
+[0m09:01:51.674675 [debug] [MainThread]: On master: COMMIT
+[0m09:01:51.675335 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m09:01:51.675769 [debug] [MainThread]: On master: Close
+[0m09:01:51.678530 [debug] [Thread-1 (]: Began running node model.northwind_dw.stg_costomers
+[0m09:01:51.679174 [info ] [Thread-1 (]: 1 of 4 START sql view model main_staging.stg_costomers ......................... [RUN]
+[0m09:01:51.679919 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly list_northwind_main_staging, now model.northwind_dw.stg_costomers)
+[0m09:01:51.680457 [debug] [Thread-1 (]: Began compiling node model.northwind_dw.stg_costomers
+[0m09:01:51.690458 [debug] [Thread-1 (]: Writing injected SQL for node "model.northwind_dw.stg_costomers"
+[0m09:01:51.691321 [debug] [Thread-1 (]: Began executing node model.northwind_dw.stg_costomers
+[0m09:01:51.692510 [debug] [Thread-1 (]: Using duckdb connection "model.northwind_dw.stg_costomers"
+[0m09:01:51.693038 [debug] [Thread-1 (]: On model.northwind_dw.stg_costomers: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "node_id": "model.northwind_dw.stg_costomers"} */
+select database_name, type from duckdb_databases()
+[0m09:01:51.693583 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m09:01:51.694893 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m09:01:51.696366 [debug] [Thread-1 (]: Using duckdb connection "model.northwind_dw.stg_costomers"
+[0m09:01:51.696901 [debug] [Thread-1 (]: On model.northwind_dw.stg_costomers: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "node_id": "model.northwind_dw.stg_costomers"} */
+
+                    select table_name, constraint_type from duckdb_constraints()
+                    where lower(database_name) = lower('northwind')
+                      and lower(schema_name) = lower('main_staging')
+                      and constraint_type in ('PRIMARY KEY', 'UNIQUE', 'FOREIGN KEY')
+                    
+[0m09:01:51.703265 [debug] [Thread-1 (]: SQL status: OK in 0.006 seconds
+[0m09:01:51.742024 [debug] [Thread-1 (]: Writing runtime sql for node "model.northwind_dw.stg_costomers"
+[0m09:01:51.743240 [debug] [Thread-1 (]: Using duckdb connection "model.northwind_dw.stg_costomers"
+[0m09:01:51.743777 [debug] [Thread-1 (]: On model.northwind_dw.stg_costomers: BEGIN
+[0m09:01:51.744667 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m09:01:51.745541 [debug] [Thread-1 (]: Using duckdb connection "model.northwind_dw.stg_costomers"
+[0m09:01:51.746389 [debug] [Thread-1 (]: On model.northwind_dw.stg_costomers: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "node_id": "model.northwind_dw.stg_costomers"} */
+
+  
+  create view "northwind"."main_staging"."stg_costomers__dbt_tmp" as (
+    select distinct
+    id as customer_id,
+    company,
+    last_name,
+    first_name,
+    email_address,
+    job_title,
+    business_phone,
+    mobile_phone,
+    fax_number,
+    address,
+    city,
+    state_province,
+    zip_postal_code,
+    country_region,
+    web_page,
+    notes,
+    attachments
+from "northwind"."raw"."customer"
+  );
+
+[0m09:01:51.748121 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m09:01:51.754335 [debug] [Thread-1 (]: Using duckdb connection "model.northwind_dw.stg_costomers"
+[0m09:01:51.754878 [debug] [Thread-1 (]: On model.northwind_dw.stg_costomers: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "node_id": "model.northwind_dw.stg_costomers"} */
+alter view "northwind"."main_staging"."stg_costomers" rename to "stg_costomers__dbt_backup"
+[0m09:01:51.755824 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m09:01:51.758076 [debug] [Thread-1 (]: Using duckdb connection "model.northwind_dw.stg_costomers"
+[0m09:01:51.758624 [debug] [Thread-1 (]: On model.northwind_dw.stg_costomers: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "node_id": "model.northwind_dw.stg_costomers"} */
+alter view "northwind"."main_staging"."stg_costomers__dbt_tmp" rename to "stg_costomers"
+[0m09:01:51.759481 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m09:01:51.775270 [debug] [Thread-1 (]: On model.northwind_dw.stg_costomers: COMMIT
+[0m09:01:51.775803 [debug] [Thread-1 (]: Using duckdb connection "model.northwind_dw.stg_costomers"
+[0m09:01:51.776320 [debug] [Thread-1 (]: On model.northwind_dw.stg_costomers: COMMIT
+[0m09:01:51.780277 [debug] [Thread-1 (]: SQL status: OK in 0.003 seconds
+[0m09:01:51.787551 [debug] [Thread-1 (]: Using duckdb connection "model.northwind_dw.stg_costomers"
+[0m09:01:51.788359 [debug] [Thread-1 (]: On model.northwind_dw.stg_costomers: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "node_id": "model.northwind_dw.stg_costomers"} */
+
+      drop view if exists "northwind"."main_staging"."stg_costomers__dbt_backup" cascade
+    
+[0m09:01:51.792177 [debug] [Thread-1 (]: SQL status: OK in 0.003 seconds
+[0m09:01:51.794854 [debug] [Thread-1 (]: On model.northwind_dw.stg_costomers: Close
+[0m09:01:51.796699 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '1794fa10-4d75-4bb6-9fdb-8b59073b9441', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7cff9144f110>]}
+[0m09:01:51.797512 [info ] [Thread-1 (]: 1 of 4 OK created sql view model main_staging.stg_costomers .................... [[32mOK[0m in 0.12s]
+[0m09:01:51.798394 [debug] [Thread-1 (]: Finished running node model.northwind_dw.stg_costomers
+[0m09:01:51.798954 [debug] [Thread-1 (]: Began running node model.northwind_dw.stg_employees
+[0m09:01:51.799632 [info ] [Thread-1 (]: 2 of 4 START sql view model main_staging.stg_employees ......................... [RUN]
+[0m09:01:51.800419 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.northwind_dw.stg_costomers, now model.northwind_dw.stg_employees)
+[0m09:01:51.800922 [debug] [Thread-1 (]: Began compiling node model.northwind_dw.stg_employees
+[0m09:01:51.802919 [debug] [Thread-1 (]: Writing injected SQL for node "model.northwind_dw.stg_employees"
+[0m09:01:51.803766 [debug] [Thread-1 (]: Began executing node model.northwind_dw.stg_employees
+[0m09:01:51.807979 [debug] [Thread-1 (]: Writing runtime sql for node "model.northwind_dw.stg_employees"
+[0m09:01:51.808768 [debug] [Thread-1 (]: Using duckdb connection "model.northwind_dw.stg_employees"
+[0m09:01:51.809286 [debug] [Thread-1 (]: On model.northwind_dw.stg_employees: BEGIN
+[0m09:01:51.809773 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m09:01:51.810549 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m09:01:51.811039 [debug] [Thread-1 (]: Using duckdb connection "model.northwind_dw.stg_employees"
+[0m09:01:51.811592 [debug] [Thread-1 (]: On model.northwind_dw.stg_employees: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "node_id": "model.northwind_dw.stg_employees"} */
+
+  
+  create view "northwind"."main_staging"."stg_employees__dbt_tmp" as (
+    select distinct
+    id as employee_id,
+    company,
+    last_name,
+    first_name,
+    email_address,
+    job_title,
+    business_phone,
+    mobile_phone,
+    fax_number,
+    address,
+    city,
+    state_province,
+    zip_postal_code,
+    country_region,
+    web_page,
+    notes,
+    attachments
+from "northwind"."raw"."employees"
+  );
+
+[0m09:01:51.812801 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m09:01:51.814998 [debug] [Thread-1 (]: Using duckdb connection "model.northwind_dw.stg_employees"
+[0m09:01:51.815553 [debug] [Thread-1 (]: On model.northwind_dw.stg_employees: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "node_id": "model.northwind_dw.stg_employees"} */
+alter view "northwind"."main_staging"."stg_employees__dbt_tmp" rename to "stg_employees"
+[0m09:01:51.816392 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m09:01:51.818016 [debug] [Thread-1 (]: On model.northwind_dw.stg_employees: COMMIT
+[0m09:01:51.818568 [debug] [Thread-1 (]: Using duckdb connection "model.northwind_dw.stg_employees"
+[0m09:01:51.819049 [debug] [Thread-1 (]: On model.northwind_dw.stg_employees: COMMIT
+[0m09:01:51.822079 [debug] [Thread-1 (]: SQL status: OK in 0.003 seconds
+[0m09:01:51.823768 [debug] [Thread-1 (]: Using duckdb connection "model.northwind_dw.stg_employees"
+[0m09:01:51.824316 [debug] [Thread-1 (]: On model.northwind_dw.stg_employees: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "node_id": "model.northwind_dw.stg_employees"} */
+
+      drop view if exists "northwind"."main_staging"."stg_employees__dbt_backup" cascade
+    
+[0m09:01:51.825114 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m09:01:51.826505 [debug] [Thread-1 (]: On model.northwind_dw.stg_employees: Close
+[0m09:01:51.827167 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '1794fa10-4d75-4bb6-9fdb-8b59073b9441', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7cff9079c680>]}
+[0m09:01:51.827919 [info ] [Thread-1 (]: 2 of 4 OK created sql view model main_staging.stg_employees .................... [[32mOK[0m in 0.03s]
+[0m09:01:51.828875 [debug] [Thread-1 (]: Finished running node model.northwind_dw.stg_employees
+[0m09:01:51.829590 [debug] [Thread-1 (]: Began running node model.northwind_dw.stg_shippers
+[0m09:01:51.830348 [info ] [Thread-1 (]: 3 of 4 START sql view model main_staging.stg_shippers .......................... [RUN]
+[0m09:01:51.830987 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.northwind_dw.stg_employees, now model.northwind_dw.stg_shippers)
+[0m09:01:51.831535 [debug] [Thread-1 (]: Began compiling node model.northwind_dw.stg_shippers
+[0m09:01:51.833556 [debug] [Thread-1 (]: Writing injected SQL for node "model.northwind_dw.stg_shippers"
+[0m09:01:51.834276 [debug] [Thread-1 (]: Began executing node model.northwind_dw.stg_shippers
+[0m09:01:51.838293 [debug] [Thread-1 (]: Writing runtime sql for node "model.northwind_dw.stg_shippers"
+[0m09:01:51.839055 [debug] [Thread-1 (]: Using duckdb connection "model.northwind_dw.stg_shippers"
+[0m09:01:51.839594 [debug] [Thread-1 (]: On model.northwind_dw.stg_shippers: BEGIN
+[0m09:01:51.840062 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m09:01:51.840838 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m09:01:51.841354 [debug] [Thread-1 (]: Using duckdb connection "model.northwind_dw.stg_shippers"
+[0m09:01:51.841849 [debug] [Thread-1 (]: On model.northwind_dw.stg_shippers: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "node_id": "model.northwind_dw.stg_shippers"} */
+
+  
+  create view "northwind"."main_staging"."stg_shippers__dbt_tmp" as (
+    select distinct
+    id as shipper_id,
+    company as shipper_company,
+    last_name,
+    first_name,
+    email_address,
+    job_title,
+    business_phone,
+    mobile_phone,
+    fax_number,
+    address,
+    city,
+    state_province,
+    zip_postal_code,
+    country_region,
+    web_page,
+    notes,
+    attachments
+from "northwind"."raw"."shippers"
+  );
+
+[0m09:01:51.843017 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m09:01:51.845185 [debug] [Thread-1 (]: Using duckdb connection "model.northwind_dw.stg_shippers"
+[0m09:01:51.845745 [debug] [Thread-1 (]: On model.northwind_dw.stg_shippers: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "node_id": "model.northwind_dw.stg_shippers"} */
+alter view "northwind"."main_staging"."stg_shippers" rename to "stg_shippers__dbt_backup"
+[0m09:01:51.846842 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m09:01:51.849703 [debug] [Thread-1 (]: Using duckdb connection "model.northwind_dw.stg_shippers"
+[0m09:01:51.850202 [debug] [Thread-1 (]: On model.northwind_dw.stg_shippers: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "node_id": "model.northwind_dw.stg_shippers"} */
+alter view "northwind"."main_staging"."stg_shippers__dbt_tmp" rename to "stg_shippers"
+[0m09:01:51.851270 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m09:01:51.854410 [debug] [Thread-1 (]: On model.northwind_dw.stg_shippers: COMMIT
+[0m09:01:51.855304 [debug] [Thread-1 (]: Using duckdb connection "model.northwind_dw.stg_shippers"
+[0m09:01:51.856166 [debug] [Thread-1 (]: On model.northwind_dw.stg_shippers: COMMIT
+[0m09:01:51.860721 [debug] [Thread-1 (]: SQL status: OK in 0.003 seconds
+[0m09:01:51.862526 [debug] [Thread-1 (]: Using duckdb connection "model.northwind_dw.stg_shippers"
+[0m09:01:51.863054 [debug] [Thread-1 (]: On model.northwind_dw.stg_shippers: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "node_id": "model.northwind_dw.stg_shippers"} */
+
+      drop view if exists "northwind"."main_staging"."stg_shippers__dbt_backup" cascade
+    
+[0m09:01:51.865159 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m09:01:51.866565 [debug] [Thread-1 (]: On model.northwind_dw.stg_shippers: Close
+[0m09:01:51.867335 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '1794fa10-4d75-4bb6-9fdb-8b59073b9441', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7cff907b5a90>]}
+[0m09:01:51.868062 [info ] [Thread-1 (]: 3 of 4 OK created sql view model main_staging.stg_shippers ..................... [[32mOK[0m in 0.04s]
+[0m09:01:51.868939 [debug] [Thread-1 (]: Finished running node model.northwind_dw.stg_shippers
+[0m09:01:51.869544 [debug] [Thread-1 (]: Began running node model.northwind_dw.stg_suppliers
+[0m09:01:51.870129 [info ] [Thread-1 (]: 4 of 4 START sql view model main_staging.stg_suppliers ......................... [RUN]
+[0m09:01:51.870875 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.northwind_dw.stg_shippers, now model.northwind_dw.stg_suppliers)
+[0m09:01:51.871398 [debug] [Thread-1 (]: Began compiling node model.northwind_dw.stg_suppliers
+[0m09:01:51.873428 [debug] [Thread-1 (]: Writing injected SQL for node "model.northwind_dw.stg_suppliers"
+[0m09:01:51.874170 [debug] [Thread-1 (]: Began executing node model.northwind_dw.stg_suppliers
+[0m09:01:51.878520 [debug] [Thread-1 (]: Writing runtime sql for node "model.northwind_dw.stg_suppliers"
+[0m09:01:51.879319 [debug] [Thread-1 (]: Using duckdb connection "model.northwind_dw.stg_suppliers"
+[0m09:01:51.879827 [debug] [Thread-1 (]: On model.northwind_dw.stg_suppliers: BEGIN
+[0m09:01:51.880334 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m09:01:51.881066 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m09:01:51.881615 [debug] [Thread-1 (]: Using duckdb connection "model.northwind_dw.stg_suppliers"
+[0m09:01:51.882118 [debug] [Thread-1 (]: On model.northwind_dw.stg_suppliers: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "node_id": "model.northwind_dw.stg_suppliers"} */
+
+  
+  create view "northwind"."main_staging"."stg_suppliers__dbt_tmp" as (
+    select
+    id as supplier_id,
+    company as supplier_company,
+    city,
+    state_province,
+    country_region
+from "northwind"."raw"."suppliers"
+  );
+
+[0m09:01:51.883179 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m09:01:51.885423 [debug] [Thread-1 (]: Using duckdb connection "model.northwind_dw.stg_suppliers"
+[0m09:01:51.885943 [debug] [Thread-1 (]: On model.northwind_dw.stg_suppliers: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "node_id": "model.northwind_dw.stg_suppliers"} */
+alter view "northwind"."main_staging"."stg_suppliers" rename to "stg_suppliers__dbt_backup"
+[0m09:01:51.886818 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m09:01:51.889001 [debug] [Thread-1 (]: Using duckdb connection "model.northwind_dw.stg_suppliers"
+[0m09:01:51.889578 [debug] [Thread-1 (]: On model.northwind_dw.stg_suppliers: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "node_id": "model.northwind_dw.stg_suppliers"} */
+alter view "northwind"."main_staging"."stg_suppliers__dbt_tmp" rename to "stg_suppliers"
+[0m09:01:51.890430 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m09:01:51.892335 [debug] [Thread-1 (]: On model.northwind_dw.stg_suppliers: COMMIT
+[0m09:01:51.892859 [debug] [Thread-1 (]: Using duckdb connection "model.northwind_dw.stg_suppliers"
+[0m09:01:51.893376 [debug] [Thread-1 (]: On model.northwind_dw.stg_suppliers: COMMIT
+[0m09:01:51.901766 [debug] [Thread-1 (]: SQL status: OK in 0.008 seconds
+[0m09:01:51.903794 [debug] [Thread-1 (]: Using duckdb connection "model.northwind_dw.stg_suppliers"
+[0m09:01:51.904337 [debug] [Thread-1 (]: On model.northwind_dw.stg_suppliers: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "node_id": "model.northwind_dw.stg_suppliers"} */
+
+      drop view if exists "northwind"."main_staging"."stg_suppliers__dbt_backup" cascade
+    
+[0m09:01:51.906556 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m09:01:51.907983 [debug] [Thread-1 (]: On model.northwind_dw.stg_suppliers: Close
+[0m09:01:51.908810 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '1794fa10-4d75-4bb6-9fdb-8b59073b9441', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7cff90955c50>]}
+[0m09:01:51.909612 [info ] [Thread-1 (]: 4 of 4 OK created sql view model main_staging.stg_suppliers .................... [[32mOK[0m in 0.04s]
+[0m09:01:51.910485 [debug] [Thread-1 (]: Finished running node model.northwind_dw.stg_suppliers
+[0m09:01:51.912280 [debug] [MainThread]: Using duckdb connection "master"
+[0m09:01:51.912705 [debug] [MainThread]: On master: BEGIN
+[0m09:01:51.913097 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m09:01:51.913924 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m09:01:51.914389 [debug] [MainThread]: On master: COMMIT
+[0m09:01:51.914823 [debug] [MainThread]: Using duckdb connection "master"
+[0m09:01:51.915347 [debug] [MainThread]: On master: COMMIT
+[0m09:01:51.916093 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m09:01:51.916811 [debug] [MainThread]: On master: Close
+[0m09:01:51.917637 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m09:01:51.918466 [debug] [MainThread]: Connection 'model.northwind_dw.stg_suppliers' was properly closed.
+[0m09:01:51.919125 [info ] [MainThread]: 
+[0m09:01:51.919705 [info ] [MainThread]: Finished running 4 view models in 0 hours 0 minutes and 0.39 seconds (0.39s).
+[0m09:01:51.921065 [debug] [MainThread]: Command end result
+[0m09:01:51.963242 [debug] [MainThread]: Wrote artifact WritableManifest to /workspaces/data_extract/target/manifest.json
+[0m09:01:51.965639 [debug] [MainThread]: Wrote artifact SemanticManifest to /workspaces/data_extract/target/semantic_manifest.json
+[0m09:01:51.967952 [debug] [MainThread]: Wrote artifact OsiDocument to /workspaces/data_extract/target/osi_document.json
+[0m09:01:51.976431 [debug] [MainThread]: Wrote artifact RunExecutionResult to /workspaces/data_extract/target/run_results.json
+[0m09:01:51.977086 [info ] [MainThread]: 
+[0m09:01:51.977851 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m09:01:51.978523 [info ] [MainThread]: 
+[0m09:01:51.979181 [info ] [MainThread]: Done. PASS=4 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=4
+[0m09:01:51.980736 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": true, "command_wall_clock_time": 1.992112, "process_in_blocks": "0", "process_kernel_time": 0.364757, "process_mem_max_rss": "187024", "process_out_blocks": "3944", "process_user_time": 3.552682}
+[0m09:01:51.981695 [debug] [MainThread]: Command `dbt run` succeeded at 09:01:51.981534 after 1.99 seconds
+[0m09:01:51.982469 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7cff97120590>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7cff9c44e580>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7cff90836570>]}
+[0m09:01:51.983088 [debug] [MainThread]: Flushing usage events
+[0m09:01:53.126798 [debug] [MainThread]: An error was encountered while trying to flush usage events
