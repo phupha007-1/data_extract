@@ -21,3 +21,4 @@ select
     tax_status_id,
     status_id as order_status_id
 from {{ source('raw', 'orders') }}
+

@@ -17,3 +17,5 @@ select
     end as category,
     attachments
 from {{ source('raw', 'products') }}
+
+
