@@ -4,6 +4,7 @@ select
     product_code,
     product_name,
     description,
+    supplier_ids,
     standard_cost,
     list_price,
     reorder_level,
