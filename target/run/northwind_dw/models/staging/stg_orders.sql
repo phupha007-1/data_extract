@@ -2,8 +2,8 @@
   
   create view "northwind"."main_staging"."stg_orders__dbt_tmp" as (
     select
-    'current'                                             as source_system,
-    id                                                    as order_id,
+    'current' as source_system,
+    id  as order_id,
     customer_id,
     employee_id,
     shipper_id,

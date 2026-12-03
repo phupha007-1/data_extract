@@ -11,11 +11,14 @@
     
     
 
+select
+    shipper_key as unique_field,
+    count(*) as n_records
 
-
-select order_id
-from "northwind"."main_warehouse"."fact_sales"
-where order_id is null
+from "northwind"."main_warehouse"."dim_shipper"
+where shipper_key is not null
+group by shipper_key
+having count(*) > 1
 
 
 

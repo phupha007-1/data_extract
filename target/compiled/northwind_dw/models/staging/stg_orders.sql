@@ -1,6 +1,6 @@
 select
-    'current'                                             as source_system,
-    id                                                    as order_id,
+    'current' as source_system,
+    id  as order_id,
     customer_id,
     employee_id,
     shipper_id,

@@ -13,9 +13,9 @@
 
 
 
-select net_amount
-from "northwind"."main_warehouse"."fact_sales"
-where net_amount is null
+select product_id
+from "northwind"."main_warehouse"."dim_product"
+where product_id is null
 
 
 

@@ -11,11 +11,14 @@
     
     
 
+select
+    product_id as unique_field,
+    count(*) as n_records
 
-
-select unit_price
-from "northwind"."main_warehouse"."fact_sales"
-where unit_price is null
+from "northwind"."main_warehouse"."dim_product"
+where product_id is not null
+group by product_id
+having count(*) > 1
 
 
 

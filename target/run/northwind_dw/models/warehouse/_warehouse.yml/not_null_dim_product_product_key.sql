@@ -13,9 +13,9 @@
 
 
 
-select quantity
-from "northwind"."main_warehouse"."fact_sales"
-where quantity is null
+select product_key
+from "northwind"."main_warehouse"."dim_product"
+where product_key is null
 
 
 

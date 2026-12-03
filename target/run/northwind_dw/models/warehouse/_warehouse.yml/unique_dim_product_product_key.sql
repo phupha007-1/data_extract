@@ -11,11 +11,14 @@
     
     
 
+select
+    product_key as unique_field,
+    count(*) as n_records
 
-
-select source_system
-from "northwind"."main_warehouse"."fact_sales"
-where source_system is null
+from "northwind"."main_warehouse"."dim_product"
+where product_key is not null
+group by product_key
+having count(*) > 1
 
 
 

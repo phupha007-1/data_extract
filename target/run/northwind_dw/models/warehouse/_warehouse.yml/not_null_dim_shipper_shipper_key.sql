@@ -13,9 +13,9 @@
 
 
 
-select discount
-from "northwind"."main_warehouse"."fact_sales"
-where discount is null
+select shipper_key
+from "northwind"."main_warehouse"."dim_shipper"
+where shipper_key is null
 
 
 
