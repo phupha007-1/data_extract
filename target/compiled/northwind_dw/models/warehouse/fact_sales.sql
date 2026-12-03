@@ -11,17 +11,24 @@ orders as (
 )
 
 select
+    -- คีย์ไป dimension (5 คอลัมน์)
     cast(strftime(o.order_date, '%Y%m%d') as integer) as order_date_key,
     dc.customer_key,
     de.employee_key,
     dp.product_key,
     coalesce(ds.shipper_key, 0) as shipper_key,
+
+    -- degenerate dimension (2 คอลัมน์)
     od.source_system,
     od.order_id,
+
+    -- ตัววัด (4 คอลัมน์)
     od.quantity,
     od.unit_price,
     od.discount,
     od.quantity * od.unit_price * (1 - od.discount) as net_amount,
+
+    -- รายละเอียดอื่น (7 คอลัมน์)
     od.status_id,
     od.date_allocated,
     od.purchase_order_id,

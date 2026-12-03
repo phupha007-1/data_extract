@@ -24,20 +24,8 @@ models:
 
   - name: dim_shipper
     columns:
-      - name: shipper_key         # shipper_key = 0 คือ Unknown (ใบสั่งซื้อที่ยังไม่ระบุบริษัทขนส่ง)
-        data_tests: [unique, not_null]
-
-  - name: dim_date
-    columns:
-      - name: date_key            # รูป YYYYMMDD ครบทุกวันของปี 2003-2006 (1,461 แถว)
-        data_tests: [unique, not_null]
-
-  - name: dim_shipper
-    columns:
       - name: shipper_key
-        data_tests:
-          - unique
-          - not_null
+        data_tests: [unique, not_null]
 
   - name: fact_sales
     columns:
