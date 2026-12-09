@@ -14,7 +14,10 @@ models:
         data_tests: [unique, not_null]
       - name: employee_id         # รหัสจากระบบต้นทาง
         data_tests: [unique, not_null]
-
+  - name: dim_date
+    columns:
+      - name: date_key 
+        data_tests: [unique, not_null]
   - name: dim_product
     columns:
       - name: product_key         # surrogate key

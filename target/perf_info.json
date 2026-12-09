@@ -1,47 +1,52 @@
 {
-    "path_count": 153,
-    "parsed_path_count": 153,
-    "static_analysis_path_count": 15,
-    "static_analysis_parsed_path_count": 15,
-    "is_partial_parse_enabled": false,
+    "path_count": 155,
+    "parsed_path_count": 155,
+    "static_analysis_path_count": 16,
+    "static_analysis_parsed_path_count": 16,
+    "is_partial_parse_enabled": true,
     "is_static_analysis_enabled": true,
-    "read_files_elapsed": 0.021368268999594875,
-    "load_macros_elapsed": 1.1612241789998734,
-    "parse_project_elapsed": 0.9762577849996887,
-    "patch_sources_elapsed": 0.0312768280000455,
-    "process_manifest_elapsed": 0.04225631799999974,
-    "load_all_elapsed": 2.3377824109998073,
+    "read_files_elapsed": 0.020430726000085997,
+    "load_macros_elapsed": 1.3361275320003188,
+    "parse_project_elapsed": 1.2225191839997933,
+    "patch_sources_elapsed": 0.03039414700015186,
+    "process_manifest_elapsed": 0.04389193799943314,
+    "load_all_elapsed": 2.768164725999668,
     "projects": [
         {
             "project_name": "northwind_dw",
-            "elapsed": 0.9737304500004029,
+            "elapsed": 1.2201669599990055,
             "parsers": [
                 {
                     "parser": "model",
-                    "elapsed": 0.37146103399982167,
-                    "parsed_path_count": 15
+                    "elapsed": 0.4360021869997581,
+                    "parsed_path_count": 16
                 },
                 {
                     "parser": "test",
-                    "elapsed": 0.6006597750001674,
+                    "elapsed": 0.15550018199974147,
+                    "parsed_path_count": 1
+                },
+                {
+                    "parser": "test",
+                    "elapsed": 0.6274727359996177,
                     "parsed_path_count": 2
                 }
             ],
-            "parsed_path_count": 17
+            "parsed_path_count": 19
         },
         {
             "project_name": "dbt_duckdb",
-            "elapsed": 0.0010618010001053335,
+            "elapsed": 0.0009775849994184682,
             "parsers": [],
             "parsed_path_count": 0
         },
         {
             "project_name": "dbt",
-            "elapsed": 0.001304452999647765,
+            "elapsed": 0.0012096589998691343,
             "parsers": [
                 {
                     "parser": "doc",
-                    "elapsed": 0.0002241180000055465,
+                    "elapsed": 0.00024050899992289487,
                     "parsed_path_count": 1
                 }
             ],
