@@ -76527,3 +76527,66 @@ having count(*) > 1
 [0m08:47:25.658895 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x72ae6c19bf50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x72ae64246db0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x72ae64246c50>]}
 [0m08:47:25.659402 [debug] [MainThread]: Flushing usage events
 [0m08:47:26.590670 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m00:29:56.420035 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017AA4C69FD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017AA27CCCD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017AA76DB890>]}
+
+
+============================== 00:29:56.454996 | 621613aa-afa7-48ac-89fb-f2898396b01e ==============================
+[0m00:29:56.454996 [info ] [MainThread]: Running with dbt=1.12.8
+[0m00:29:56.456604 [debug] [MainThread]: running dbt with arguments {'maximum_seed_size_mib': '1', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'static_parser': 'True', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\phuph\\Downloads\\data_extract-main (2)\\data_extract-main', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'use_colors': 'True', 'hints_enabled': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'invocation_command': 'dbt run', 'log_path': 'C:\\Users\\phuph\\OneDrive\\Desktop\\data_extract\\logs'}
+[0m00:29:57.089873 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '621613aa-afa7-48ac-89fb-f2898396b01e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017AA7D37CE0>]}
+[0m00:29:57.220496 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '621613aa-afa7-48ac-89fb-f2898396b01e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017AA763B350>]}
+[0m00:29:57.228961 [info ] [MainThread]: Registered adapter: duckdb=1.11.1
+[0m00:29:57.844815 [debug] [MainThread]: checksum: be132ecc3bfc984a2ad4f9e1b22235050a76abaea352236dacc2dc325771198c, vars: {}, profile: northwind_dw, target: dev, version: 1.12.8
+[0m00:29:57.846548 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+'charmap' codec can't decode byte 0x8a in position 3: character maps to <undefined>
+[0m00:29:57.887017 [error] [MainThread]: Traceback (most recent call last):
+  File "C:\Users\phuph\Downloads\data_extract-main (2)\data_extract-main\.venv\Lib\site-packages\dbt\cli\requires.py", line 198, in wrapper
+    result, success = func(*args, **kwargs)
+                      ~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\phuph\Downloads\data_extract-main (2)\data_extract-main\.venv\Lib\site-packages\dbt\cli\requires.py", line 144, in wrapper
+    return func(*args, **kwargs)
+  File "C:\Users\phuph\Downloads\data_extract-main (2)\data_extract-main\.venv\Lib\site-packages\dbt\cli\requires.py", line 295, in wrapper
+    return func(*args, **kwargs)
+  File "C:\Users\phuph\Downloads\data_extract-main (2)\data_extract-main\.venv\Lib\site-packages\dbt\cli\requires.py", line 340, in wrapper
+    return func(*args, **kwargs)
+  File "C:\Users\phuph\Downloads\data_extract-main (2)\data_extract-main\.venv\Lib\site-packages\dbt\cli\requires.py", line 387, in wrapper
+    return func(*args, **kwargs)
+  File "C:\Users\phuph\Downloads\data_extract-main (2)\data_extract-main\.venv\Lib\site-packages\dbt\cli\requires.py", line 403, in wrapper
+    setup_manifest(ctx, write=write, write_perf_info=write_perf_info)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\phuph\Downloads\data_extract-main (2)\data_extract-main\.venv\Lib\site-packages\dbt\cli\requires.py", line 478, in setup_manifest
+    ctx.obj["manifest"] = parse_manifest(
+                          ~~~~~~~~~~~~~~^
+        runtime_config,
+        ^^^^^^^^^^^^^^^
+    ...<3 lines>...
+        active_integrations,
+        ^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\phuph\Downloads\data_extract-main (2)\data_extract-main\.venv\Lib\site-packages\dbt\parser\manifest.py", line 2671, in parse_manifest
+    manifest = ManifestLoader.get_full_manifest(
+        runtime_config,
+        write_perf_info=write_perf_info,
+    )
+  File "C:\Users\phuph\Downloads\data_extract-main (2)\data_extract-main\.venv\Lib\site-packages\dbt\parser\manifest.py", line 353, in get_full_manifest
+    loader = cls(
+        config,
+    ...<2 lines>...
+        file_diff=file_diff,
+    )
+  File "C:\Users\phuph\Downloads\data_extract-main (2)\data_extract-main\.venv\Lib\site-packages\dbt\parser\manifest.py", line 304, in __init__
+    self.manifest.state_check = self.build_manifest_state_check()
+                                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\phuph\Downloads\data_extract-main (2)\data_extract-main\.venv\Lib\site-packages\dbt\parser\manifest.py", line 1210, in build_manifest_state_check
+    project_hashes[name] = FileHash.from_contents(fp.read())
+                                                  ~~~~~~~^^
+  File "C:\Users\phuph\AppData\Local\Python\pythoncore-3.14-64\Lib\encodings\cp874.py", line 23, in decode
+    return codecs.charmap_decode(input,self.errors,decoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeDecodeError: 'charmap' codec can't decode byte 0x8a in position 3: character maps to <undefined>
+
+[0m00:29:57.889872 [debug] [MainThread]: Command `dbt run` failed at 00:29:57.889599 after 1.81 seconds
+[0m00:29:57.890532 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017AA7E34D50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017AA7E35050>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017AA80B4E60>]}
+[0m00:29:57.890992 [debug] [MainThread]: Flushing usage events
+[0m00:29:59.093252 [debug] [MainThread]: An error was encountered while trying to flush usage events
