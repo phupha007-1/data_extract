@@ -2,4 +2,4 @@ import streamlit as st
 import pandas as pd
 import numpy as np
 
-st.title("Hello, Streamlit!")
+st.title("อ้วนสู้ๆ")
